@@ -1,0 +1,11 @@
+FROM python:3.11-slim
+
+# 安装 PyMuPDF
+RUN pip install --no-cache-dir PyMuPDF==1.23.8
+
+WORKDIR /data
+
+# 复制书签脚本
+COPY add_bookmark.py /app/add_bookmark.py
+
+ENTRYPOINT ["python", "/app/add_bookmark.py"]
