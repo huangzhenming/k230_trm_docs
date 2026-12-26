@@ -15,9 +15,14 @@ def slugify(text):
     return text.lower()
 
 def main():
-    src = Path('K230_TRM.md')
-    out_dir = Path('chapters')
-    out_dir.mkdir(exist_ok=True)
+    # 切换到项目根目录
+    import os
+    os.chdir(os.path.dirname(os.path.abspath(__file__)))
+    os.chdir('..')
+
+    src = Path('src/K230_TRM.md')
+    out_dir = Path('src/chapters')
+    out_dir.mkdir(exist_ok=True, parents=True)
 
     lines = src.read_text(encoding='utf-8').split('\n')
 

@@ -1,6 +1,16 @@
-*.pdf
+# Claude Code 会话数据
+.claude/
+
+# 临时文件
 *~
 *.swp
 .vscode
-*.html
-*.json
+
+# 构建产物（dist/ 整个目录、临时 HTML、书签缓存）
+dist/
+K230_TRM_temp.html
+headings_cache.json
+
+# PDF 默认不跟踪，但保留 docs/ 里的原始参考 PDF 作为比对基线
+*.pdf
+!docs/K230_Technical_Reference_Manual_V0.3.1_20241118.pdf

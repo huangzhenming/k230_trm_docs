@@ -1,4 +1,4 @@
-![封面](./pictures/cover/cover_page.png)
+![](./pictures/cover/cover_page.png)
 
 **<font size="8" style="float:right">K230 Technical Reference Manual</font>**
 
@@ -18,7 +18,7 @@ Due to product version upgrades or other reasons, the content of this document m
 
 **<font size=3>Trademark Notice</font>**
 
-![封面2](./pictures/cover/logo.png)
+![](./pictures/cover/logo.png)
 "Canaan" and other Canaan trademarks are trademarks of Canaan Creative Co., LTD and its affiliates. All other trademarks or registered trademarks that may be mentioned in this document are owned by their respective owners.
 
 **<font size=3>All rights reserved©2024Canaan Creative Co., LTD</font>**
@@ -73,21 +73,21 @@ This document is intended for:
   [Figure 1-1](#3d-struct_hardware_scheme) shows intelligent door locks solution of K230
 <a id=3d-struct_hardware_scheme></a>
 
-![3d-struct_hardware_scheme](./pictures/top/3d-struct_hardware_scheme.jpg)
+![](./pictures/top/3d-struct_hardware_scheme.jpg)
 
 ### 1.2.2 K230 dictionary pens solution
 
   [Figure 1-2](#dictionary_pen_hardware_scheme) shows dictionary pens solution of K230
 <a id=dictionary_pen_hardware_scheme></a>
 
-![dictionary_pen_hardware_scheme](./pictures/top/dictionary_pen_hardware_scheme.jpg)
+![](./pictures/top/dictionary_pen_hardware_scheme.jpg)
 
 ### 1.2.3 K230 IPC solution
 
   [Figure 1-3](#IPC_hardware_scheme) shows IPC solution of K230
 <a id=IPC_hardware_scheme></a>
 
-![IPC_hardware_scheme](./pictures/top/IPC_hardware_scheme.jpg)
+![](./pictures/top/IPC_hardware_scheme.jpg)
 
 ## 1.3 Architecture
 
@@ -96,7 +96,7 @@ This document is intended for:
   [Figure 1-4](#Figure_1-4) shows the logic block diagram of K230
 <a id=Figure_1-4></a>
 
-![Figure 1-4](./pictures/top/k230_architecture.jpg)
+![](./pictures/top/k230_architecture.jpg)
 
 ### 1.3.2 Process Core
 
@@ -377,7 +377,7 @@ For details about the address space, see [Table 1-2](#Table_1-2)
 <div align=center>
 <a id=Figure_2-1-1></a>
 
-![clock block diagram](./pictures/others/reset-diagram.png)
+![](./pictures/others/reset-diagram.png)
 
 </div>
 
@@ -963,7 +963,7 @@ CPU1 and KPU module support DVFS. Their frequency should meet current voltage. W
 
 <div align=center>
 <a id=Figure_2-2-1></a>
-![clock block diagram](./pictures/others/clock-diagram.png)
+![](./pictures/others/clock-diagram.png)
 </div>
 
 ### 2.2.3 Function description
@@ -2109,7 +2109,7 @@ Table 2-3-1 power domain
 <div align=center>
 <a id=Figure_2-3-1></a>
 
-![block diagram](./pictures/others/pmu.png)
+![](./pictures/others/pmu.png)
 
 </div>
 
@@ -3378,7 +3378,7 @@ Table Mapping between the interrupt bits and interrupt sources
 
 <a id=Figure_2-5-1></a>
 
-![unname images](./pictures/others/pdma.png)
+![](./pictures/others/pdma.png)
 
 #### 2.5.1.3 Function Description
 
@@ -4109,7 +4109,7 @@ The SDMA has the following features:
 <center>
 <a id=Figure_2-5-2></a>
 
-![描述](./pictures/sdma/gsdma_block.png)</center>
+![](./pictures/sdma/gsdma_block.png)</center>
 &#8195; &#8195;The sdma and gdma share one dma architecture, names as gsdma.the gsdma has 1 master data transfer interface and 1 slave config interface, the master interface is axi4 and the slave interface is apb2.0. Both the sdma and gdma access to the master interface through the arbiter and they share the base address of the register space.
 
 #### 2.5.2.4 Functional Description
@@ -4148,7 +4148,7 @@ In line mode, the total length of the current data is line_size, line_space and 
 2D mode can move 2D format data(such as image)to the target memory for continuous storage.
 
 The source data is stored as follows:
-<center>![描述](./pictures/sdma/sdma_line.png)</center>
+<center>![](./pictures/sdma/sdma_line.png)</center>
 <center>Figure 2.5.2.2 sdma line structure</center>
 
 The destination data is stored continuously, there is no gap between lines so line_space will not be used.
@@ -5202,7 +5202,7 @@ The wdt supports the following features:
 
 <div align=center>
 
-![wdt diagram](./pictures/others/diagram-wdt.png)
+![](./pictures/others/diagram-wdt.png)
 
 </div>
 <div align=center>wdt diagram</div>
@@ -5428,7 +5428,7 @@ The RTC has the following features:<br>
 <center>
 <a id=Figure_2-8-1></a>
 
-![图片描述](./pictures/chapter/2/2-8-1.png)<br>
+![](./pictures/chapter/2/2-8-1.png)<br>
 
 Figure <a id=2.8图1></a>2-8-1 RTC Block Diagram<br></center>
 
@@ -5441,7 +5441,7 @@ The RTC_register module is a register module of RTC. It mainly interacts with th
 The RTC_Timer module is the main functional module of RTC, which is used to realize the real-time timing function and complete the counting of year, month, day, week, hour, minute and second. RTC The minimum unit of timing is one cycle of a 32768Hz clock. RTC The function of automatically setting a leap in leap years is supported.<br>
 The RTC_interrupt module is the interrupt generation unit of RTC, which mainly generates periodic interrupt and periodic interrupt. The timed interrupt supports each independent timed interrupt of the year, month, day, week, hour, minute, and second, or several combinations of timed interrupts. The year triggers the comparison of leap year flags, and the century triggers the comparison of the preceding and later century flags. Periodic interrupt can be triggered every year, month, day, week, hour, minute, second, 1/8 second, and 1/64 second.<br>
 
-![图片描述](./pictures/chapter/2/2-8-2.png)<br>
+![](./pictures/chapter/2/2-8-2.png)<br>
 
 Figure <a id=2.8图2>2-8-2</a> RTC Architecture Diagram<br>
 
@@ -5636,7 +5636,7 @@ NOTE: After the RTC module is powered on for the first time, it usually keeps wo
 
 <a id=Figure_2-9-1></a>
 
-![unname images](./pictures/images/mailbox.png)
+![](./pictures/images/mailbox.png)
 
 &#8195; &#8195;As shown above, the Mailbox clock reset signal comes from mailbox_pclk and mailbox_presetn of sysctrl, and the default operating frequency is 100MHz.
 Mailbox is composed of interface control module, mutual exclusion lock module and RegFile module. The interface control module is responsible for communicating with the bus interface; the mutual exclusion lock module provides mutual exclusion lock service to cpu0_sys and cpu1_sys; RegFile is responsible for signal configuration or state latching of each module.
@@ -6420,7 +6420,7 @@ The block diagram of TSENSOR is shown in Figure 2-10-1. It contains a TSensor IP
 <div align=center>
 <a id=Figure_2-10-1></a>
 
-![unname images](./pictures/images/ts_block_diagram.jpg)
+![](./pictures/images/ts_block_diagram.jpg)
 
 </div>
 
@@ -6442,7 +6442,7 @@ There are three output modes: Single output mode, Continuous output mode and Sta
 Figure 2-10-2 Single Output Mode Sequence
 <div align=center>
 
-![unname images](./pictures/images/ts_single_mode.jpg)
+![](./pictures/images/ts_single_mode.jpg)
 
 </div>
 
@@ -6453,7 +6453,7 @@ Figure 2-10-2 Single Output Mode Sequence
 Figure 2-10-3 Continuous Output Mode Sequence
 <div align=center>
 
-![unname images](./pictures/images/ts_continouns_mode.jpg)
+![](./pictures/images/ts_continouns_mode.jpg)
 
 </div>
 
@@ -6539,7 +6539,7 @@ cpu0_subsystem is used to SoC system services, run LINUX OS.
 [Figure 3-1-1](#Figure_3-1-1) Logical block diagram of the cpu0 subsystem
 <a id=Figure_3-1-1></a>
 
-![unname images](./pictures/images/cpu0.png)
+![](./pictures/images/cpu0.png)
 
 #### 3.1.2.2 Features
 
@@ -7954,7 +7954,7 @@ Core 0 super user mode interrupt response/completion register.
 [Figure 3-2-1](#Figure_3-2-1) Logical block diagram of the cpu1 subsystem
 <a id=Figure_3-2-1></a>
 
-![unname images](./pictures/images/cpu1.png)
+![](./pictures/images/cpu1.png)
 
 #### 3.2.2.2 Features
 
@@ -7987,7 +7987,7 @@ The registers of cpu1_sys are the same as those of cpu0_sys.
 [Figure 4-1-1](#Figure_4-1-1) The location of the KPU in the system
 <a id=Figure_4-1-1></a>
 
-![Figure 4-1 Location of the KPU in the system](./pictures/others/KPU.png)
+![](./pictures/others/KPU.png)
 
 ## 4.2 Function Description
 
@@ -8034,7 +8034,7 @@ The registers of cpu1_sys are the same as those of cpu0_sys.
 [Figure 5-1-1](#Figure_5-1-1) ddr system diagram
 <a id=Figure_5-1-1></a>
 
-![block diagram](./pictures/DDR$&P1.png)
+![](./pictures/DDR/DDR_P1.png)
 
 &emsp;&emsp;For the PHY, it have below advantages:
 
@@ -8107,12 +8107,12 @@ The registers of cpu1_sys are the same as those of cpu0_sys.
 [Figure 5-1-2](#Figure_5-1-2) system overview
 <a id=Figure_5-1-2></a>
 
-![ddr architecture diagram](./pictures/DDR$&P2.png)
+![](./pictures/DDR/DDR_P2.png)
 
 #### 5.1.3.2 address mapping
 
 &emsp;&emsp;the ddrc converts this system address to a physical address. It maps the system address to the SDRAM rank, bank, row, and column addresses,
-![ddr address mapping](./pictures/DDR$&P3.png)
+![](./pictures/DDR/DDR_P3.png)
 &emsp;&emsp;The address mapper maps HIF word addresses to SDRAM addresses by selecting the HIF address bit that maps to each and every applicable SDRAM address bit. While it is possible to map HIF address bits to a SDRAM address in any desired manner, the full available address space is accessible only when no two SDRAM address bits are determined by the same HIF address bit. Each SDRAM address bit has an associated register vector to determine its source. Registers ADDRMAPx (x = 0 to 11) are used to program the address mapper.
 The HIF address bit number is determined by adding the internal base of the ADDRMAPx (x = 0 to 11) register to the programmed value for that register, as described in the following equation:
  &emsp;&emsp;HIF address bit number = [internal base] + [register value]
@@ -8121,7 +8121,7 @@ If this register is programmed to 2, the HIF address bit can be calculated by us
 [HIF address bit number] = 7 + 2 = 9
 In other words, the column address bit 7 sent to SDRAM would always be equal to hif_cmd_addr[9] of the corresponding HIF source address.
 the figure of System Address to Physical Address Mapping
-![ddr address mapping](./pictures/DDR$&P4.png)
+![](./pictures/DDR/DDR_P4.png)
 
 Note:
 
@@ -8230,7 +8230,7 @@ csysmode_ddrc/ csysdiscamdrain_ddrc /csysfrequency_ddrc
 ##### 5.1.3.4.3 Phy low power modes
 
 &emsp; &emsp;The PHY power states can be grouped into two categories: Active (Mission Mode) and Standby. The PHY provides a mix of low power states with varying exit latencies so that memory controller / SoC can dynamically take advantage of memory system idle windows.
-![phy low power modes](./pictures/DDR$&P5.png)
+![](./pictures/DDR/DDR_P5.png)
 
 ##### 5.1.3.4.4 IO retention mode
 
@@ -8414,7 +8414,7 @@ The other group of KPU1 ports, axi slave 0, and axi slave 1 are shared. KPU1 has
 [Figure 5-2-1](#Figure_5-2-1) sram block diagram
 <a id=Figure_5-2-1></a>
 
-![unname images](./pictures/SRAM/sram.png)
+![](./pictures/SRAM/sram.png)
 
 ### 5.2.3 Function Description
 
@@ -8422,7 +8422,7 @@ The other group of KPU1 ports, axi slave 0, and axi slave 1 are shared. KPU1 has
 
 ##### 5.2.3.1.1 Decompression module does not work
 
-![unname images](./pictures/SRAM/sram1.png)
+![](./pictures/SRAM/sram1.png)
 &#8195; &#8195; A total of 2MB sram is divided into 16 sram blocks, Mem 0~15. Mem 0~7 is accessed by KPU port 0, and Mem 8~15 is accessed by KPU port 1. In order to make the kpu0 port and kpu1 port work in parallel, the address spaces Mem0~7 and Mem8~15 odd and even addresses seen from the bus side are spliced.
 For example, as shown in the figure above, the 16 bytes of the offset address 0x0 are in Mem0, and the 16 bytes of the offset address 0x10 are in Mem8
 The 16 bytes of offset address 0x20 are in Mem0, and the 16 bytes of offset address 0x30 are in Mem8.
@@ -8430,7 +8430,7 @@ Mem0 and Mem8 are a pair, Mem1 and Mem9 are a pair, and each pair of sram takes 
 
 ##### 5.2.3.1.2 Decompression working mode
 
-![unname images](./pictures/SRAM/sram2.png)
+![](./pictures/SRAM/sram2.png)
 &#8195; &#8195; When decompressing, 6 sram (yellow part) are occupied. In order not to affect the continuity of other addresses, Mem0/Mem1/Mem2/Mem8/Mem9/Mem10 is used as the decompression module.
 When these srams are decompressed,Mem9/Mem10 (green sram) as input buffer, Mem0/Mem1/Mem2/Mem8 (red sram) as output buffer.
 The rest of the block space mapping is still an interleaving mechanism, regardless of whether the decompression works.
@@ -8499,13 +8499,13 @@ The standard SPI is connected to a 1-bit data input line and a 1-bit data output
 [Figure 5-3-1](#Figure_5-3-1) Write Operation in Standard SPI Format
 <a id=Figure_5-3-1></a>
 
-![unname images](./pictures/chapter/5/5-3-1.jpg)
+![](./pictures/chapter/5/5-3-1.jpg)
 
 Figure 5-3-2 shows the read timing of the standard SPI.
 [Figure 5-3-2](#Figure_5-3-2) Read timing of the standard SPI
 <a id=Figure_5-3-2></a>
 
-![unname images](./pictures/chapter/5/5-3-2.jpeg)
+![](./pictures/chapter/5/5-3-2.jpeg)
 
 Note the following:
 
@@ -8517,10 +8517,10 @@ Figure 5-3-3 and Figure 5-3-4 show Instruction transmitted in standard and addre
 [Figure 5-3-3](#Figure_5-3-3) Write Operation
 <a id=Figure_5-3-3></a>
 
-![unname images](./pictures/chapter/5/5-3-3.jpg)
+![](./pictures/chapter/5/5-3-3.jpg)
 <a id=Figure_5-3-4></a>
 
-![unname images](./pictures/chapter/5/5-3-4.jpeg)
+![](./pictures/chapter/5/5-3-4.jpeg)
 [Figure 5-3-4](#Figure_5-3-4) Read Operation
 Figure 5-3-4 Read Operation
 
@@ -8532,10 +8532,10 @@ Note the following:
 Figure 5-3-5 and Figure 5-3-6 show Instruction and Address both transmitted in Enhanced SPI format.
 [Figure 5-3-5](#Figure_5-3-5) Write Operation
 <a id=Figure_5-3-5></a>
-![unname images](./pictures/chapter/5/5-3-5.jpeg)
+![](./pictures/chapter/5/5-3-5.jpeg)
 <a id=Figure_5-3-6></a>
 
-![unname images](./pictures/chapter/5/5-3-6.jpeg)
+![](./pictures/chapter/5/5-3-6.jpeg)
 [Figure 5-3-6](#Figure_5-3-6) Read Operation
 
 Note the following:
@@ -8548,7 +8548,7 @@ Figure 5-3-7 shows Instruction only transfer in enhanced SPI format.
 [Figure 5-3-7](#Figure_5-3-7) Instruction only transfer in enhanced SPI format
 <a id=Figure_5-3-7></a>
 
-![unname images](./pictures/chapter/5/5-3-7.jpg)
+![](./pictures/chapter/5/5-3-7.jpg)
 
 #### 5.3.2.2  Operations in Internal DMA Mode
 
@@ -8563,7 +8563,7 @@ The FMC uses RX_SAMPLE_DLY register to change the sampling point of rxd signal.
 - If RX_SAMPLE_DLY field of the SE register is set to 1, then SPI delays sampling point by programmed number of ssi_clk cycles + 0.5 * (ssi_clk period). Thus, the sampling is done on negative edge of ssi_clk signal as described in the figure Figure 5-3-8.
 <a id=Figure_5-3-8></a>
 
-![unname images](./pictures/chapter/2/2-46.png)
+![](./pictures/chapter/2/2-46.png)
 Figure 5-3-8 Effects of Round-Trip Routing Delays on the sclk_out Signal
 The slave uses the sclk_out signal from the master as a strobe in order to drive rxd signal data onto the serial bus. Routing and sampling delays on the sclk_out signal by the slave device can mean that the rxd bit has not stabilized to the correct value before the master samples the rxd signal. Figure 5-3-8 shows an example of how a routing delay on the rxd signal can result in an incorrect rxd value at the default time when the master samples the port.
 Note:
@@ -8583,7 +8583,7 @@ DDR commands enable data to be transferred on both edges of clock. Following are
 - Instruction, address, and data are all transmitted or received in DDR format.
 The SPI_DDR_EN (SPI_CTRLR0[16]) bit is used to determine if the Address and data have to be transferred in DDR mode and INST_DDR_EN (SPI_CTRLR0[17]) bit is used to determine if Instruction must be transferred in DDR format. These bits are only valid when the CTRLR0.SPI_FRF bit is set to be in Dual, Quad or Octal mode.
 Figure 5-3-9 describes a DDR write transfer where instruction, address and data all are transferred in DDR format.
-![unname images](./pictures/chapter/2/2-79.png)
+![](./pictures/chapter/2/2-79.png)
 Figure 5-3-9 DDR Transfer with Instruction, Address and Data Transmitted in DDR Format
 
 #### 5.3.2.5 Clock Ratios
@@ -8592,14 +8592,14 @@ Figure 5-3-9 DDR Transfer with Instruction, Address and Data Transmitted in DDR 
 Fsclk_out = Fssi_clk/SCKDV
 Where, SCKDV is a programmable register holding any even value in the range 0 – 65,534. If SCKDV = 0, sclk_out is disabled. When in DDR mode, SCKDV needs to be greater than or equal to 2.
 The sclk_out line only toggles when an active transfer is in progress. At all other time, it is held in inactive state, as define by the serial protocol under which it operates.Figure 5-3-10 illustrates the maximum ratio between sclk_out signal and ssi_clk signal.
-![unname images](./pictures/chapter/2/2-35.png)
+![](./pictures/chapter/2/2-35.png)
 Figure 5-3-10 Maximum sclk_out/ssi_clk Ratio
 
 #### 5.3.2.6 Read Data Strobe Signal
 
 &#8195; &#8195; To achieve high frequency, data strobe signaling is used in read operations. The FMC provides the SSIC_HAS_RXDS configurable parameter to include the data strobe signal.
 When SSIC_HAS_RXDS is set to 1, the SPI_CTRLR0field of the SPI_RXDS_EN register needs to be programed to 1 to sample incoming data with respect to the read data strobe signal, as shown in Figure 2-83. If the SPI_CTRLR0.SPI_RXDS_EN signal is not set to 1, the data is sampled based on the existing logic. It is expected that the device uses the incoming clock and feeds it back to The FMC as a data strobe. The FMC transmits only sufficient amount of clock cycles to complete the transfer. If the number of data frames expected is four, The FMC transmits only four clocks as shown in Figure 5-3-11.
-![unname images](./pictures/chapter/2/2-83.png)
+![](./pictures/chapter/2/2-83.png)
 Figure 5-3-11 Example of a Transfer Using Read Data Strobe Signal
 
 #### 5.3.2.7 eXecute In Place (XIP) Mode
@@ -8654,8 +8654,8 @@ Once the CTRLR0 and SPI_CTRLR0 registers are programmed with correct values for 
 - The length of data frame is derived from AHB signal hsize that is 32-bit.
 - The xip_en signal must be active for the address phase of the burst.
 - The address sent on AHB SPI line is same as the address sent by the AHB interface. The number of bits sent on SPI line is defined by ADDR_L field of the SPI_CTRLR0 register.
-![unname images](./pictures/chapter/2/2-103_1.png)
-![unname images](./pictures/chapter/2/2-103_2.png)
+![](./pictures/chapter/2/2-103_1.png)
+![](./pictures/chapter/2/2-103_2.png)
 Figure 5-3-12 XIP Transfer
 
 **AHB WAIT Transfers**
@@ -8687,7 +8687,7 @@ The interrupt(ssi_txu_intr) is raised when the transmit FIFO goes empty. The int
 For EBT conditions, the data bits sent until the slave is deselected is considered valid, and are transferred to SPI side. The master needs to resume this transfer as a new transfer including the address and instruction phase.
 
 A typical XIP write transfer is shown in Figure 5-3-13
-![unname images](./pictures/chapter/2/2-110.png)
+![](./pictures/chapter/2/2-110.png)
 Figure 5-3-13 XIP Write Transfer
 
 Note:
@@ -8706,11 +8706,11 @@ If any of these conditions are not met, the controller issues an error response 
 The internal register (DDR_DRIVE_EDGE) determines the edge on which the data is transmitted. The FMC sends data with respect to baud clock, which is an integral multiple of the internal clock (ssi_clk * BAUDR). The data needs to be transmitted within half clock cycle (BAUDR/2), therefore the maximum value for DDR_DRIVE_EDGE register is equal to [(BAUDR/2)-1]. Data is driven before ((BAUD/2)-TXD_DRIVE_EDGE) ssi_clk before the sampling edge. If the programmed value of DDR_DRIVE_EDGE is 0 then data is transmitted edge-aligned with respect to sclk_out (baud clock). If the programmed value of DDR_DRIVE_EDGE register is set to 1 then the data is
 transmitted two ssi_clk before the edge of sclk_out.
 In Figure 5-3-14, transmit edge and driving edge of the data are the same. This is default behavior in DDR mode. Figure 2-81, and Figure 2-82 show how data is transmitted using different values of the DDR_DRIVE_EDGE register.
-![unname images](./pictures/chapter/2/2-80.png)
+![](./pictures/chapter/2/2-80.png)
 Figure 5-3-14 Transmit Data With DDR_DRIVE_EDGE = 0
-![unname images](./pictures/chapter/2/2-81.png)
+![](./pictures/chapter/2/2-81.png)
 Figure 5-3-15 Transmit Data With DDR_DRIVE_EDGE = 1
-![unname images](./pictures/chapter/2/2-82.png)
+![](./pictures/chapter/2/2-82.png)
 Figure 5-3-16 Transmit Data With DDR_DRIVE_EDGE = 2
 
 #### 5.3.3.4 Process of Reading Data in Internal DMA Mode
@@ -9468,7 +9468,7 @@ Offset Address: 0x148   Total Reset Value:0x00000072
 [Figure 6-2-1](#Figure_6-2-1) video core block diagram
 <a id=Figure_6-2-1></a>
 
-![unname images](./pictures/picture/video/archi.jpeg)
+![](./pictures/picture/video/archi.jpeg)
 
 ## 6.3 Function description
 
@@ -9793,7 +9793,7 @@ The scalar processing module provides high-performance scalar processing for YUV
 [Figure 7-2-1](#Figure_7-2-1) dewarp block diagram
 <a id=Figure_7-2-1></a>
 
-![unname images](./pictures/picture/isp/DW.jpeg)
+![](./pictures/picture/isp/DW.jpeg)
 
 ### 7.2.3 Function description
 
@@ -10065,7 +10065,7 @@ The 2D accelerator is mainly used for hardware realization of image OSD, CSC cal
 [Figure 7-4-1](#Figure_7-4-1) noai-2d block diagram
 <a id=Figure_7-4-1></a>
 
-![unname images](./pictures/kpu/noai-2d.png)
+![](./pictures/kpu/noai-2d.png)
 
 <br>
 
@@ -10704,7 +10704,7 @@ Offset Address: 0x3bc Total Reset Value: 0x0
 [Figure 8-1-1](#Figure_8-1-1) VI block diagram
 <a id=Figure_8-1-1></a>
 
-![unname images](./pictures/picture/isp/20221207-160457.jpeg)
+![](./pictures/picture/isp/20221207-160457.jpeg)
 
 ### 8.1.3 Function description
 
@@ -10723,12 +10723,12 @@ Offset Address: 0x3bc Total Reset Value: 0x0
 
 &#8195; &#8195; VI supports up to three sensors. It may be three 2lane sensors or one 4lane sensor and one 2lane sensor.
 For the three 2lane sensors scenario, the diagram is shown as Figure 8-2.<br>
-![unname images](./pictures/picture/isp/2lane.jpeg)
+![](./pictures/picture/isp/2lane.jpeg)
 
 Figure 8-2 three 2lane sensors input
 
 For the one 4lane sensor and one 2lane sensor, the diagram is shown as Figure 8-3.<br>
-![unname images](./pictures/picture/isp/4lane.jpg)
+![](./pictures/picture/isp/4lane.jpg)
 
 Figure 8-3 one 4lane sensor + one 2lane sensor input
 
@@ -10737,7 +10737,7 @@ If the sensor is 3D sensor, it can only be connected to MIPI Rxdphy1.
 #### 8.1.3.3 Slave mode
 
 &#8195; &#8195; VI supports sensor dual-slave mode. Both sensors work in slave mode and VI provide the clock, vsync and hsync signals to sensors to control the synchronization of the two sensors. The diagram is shown as Figure 8-4.
-![unname images](./pictures/picture/isp/slave%20mode.jpeg)
+![](./pictures/picture/isp/slave%20mode.jpeg)
 
 Figure 8-4 slave sensor mode
 
@@ -10747,12 +10747,12 @@ Figure 8-4 slave sensor mode
 
 - follow strobe mode for 3D sensor
 VI detect the strobe signals of 3D sensor and provide the flash_trigger_0 and flash_trigger_1 signals. The delay between the strobe signal and flash_trigger_0/1 signal doesn't exceed 1us. Also, the strobe detection supports deglitch. The timing is shown as Figure 8-5.<br>
-![unname images](./pictures/picture/isp/follow_strobe.jpeg)
+![](./pictures/picture/isp/follow_strobe.jpeg)
 Figure 8-5 follow strobe mode for 3D sensor
 
 - strobe-based pwm mode for 3D sensor
 In order to increase the flexibility of strobe, VI support strobe-based pwm mode. When the strobe signal is detected, VI generate the flash_trigger_0 signal via counter configured by software. And then generate the flash_trigger_1 signal according to the delay counter configured by software. In this mode, there is no need to follow the strobe signal except for the first one. The timing is shown as Figure 8-6.<br>
-![unname images](./pictures/picture/isp/follow_pwm.jpeg)
+![](./pictures/picture/isp/follow_pwm.jpeg)
 Figure 8-6 strobe-based pwm mode for 3D sensor
 
 VI also support the flash trigger for non 3D sensor. It supports the follow-strobe mode and strobe-based pwm mode and normal pwm mode.
@@ -10763,13 +10763,13 @@ It is the same as follow strobe mode for 3D sensor except that only flash_trigge
 It is the same as strobe-based pwm mode for 3D sensor except that only flash_trigger_0 is active.
 - normal pwm mode<br>
 
-![unname images](./pictures/picture/isp/pwm.jpeg)
+![](./pictures/picture/isp/pwm.jpeg)
 Figure 8-7 pwm mode
 
 #### 8.1.3.5 IR data and speckle data seperator
 
 VI support to seperate the IR data and speckle data to different dvp interface based on the frame interrupt.<br>
-![unname images](./pictures/picture/isp/flash_trig.jpeg)
+![](./pictures/picture/isp/flash_trig.jpeg)
 
 Figure 8-8 IR and speckle date sperator
 
@@ -11352,7 +11352,7 @@ When VI receive a frame of the image, the timestamp mechanism is triggered by th
 [Figure 8-2-1](#Figure_8-2-1) vo block diagram
 <a id=Figure_8-2-1></a>
 
-![unname images](./pictures/others/vo.png)
+![](./pictures/others/vo.png)
 Up to 13 layers are supported. Each layer could be configured with output position and size. And layers should be configured within background layer. Background layer corresponds to display region indicated by “DEN” of DPI interface.
 OSD layers support pixel-by-pixel alpha blending and global-alpha-blending, other layers only support global-alpha-blending.
 
@@ -16098,7 +16098,7 @@ The receiver side remains in control mode while receiving LP-11 in the lines. An
 
 From the transmitter side, high-speed mode is entered when the corresponding txrequesths input is set high (assuming that the PHY is in Stop state), PLL is enabled and locked. A TX HS request is not allowed if these conditions are not met. This request is processed in a slightly different way for clock and data lanes. For a clock lane, processing the high-speed starts wtih the transmission of a low-power sequence (LP01 and LP00). Only after generating this sequence the low-power driver is disabled, and the high-speed driver enabled. After the time necessary to settle TCLK-ZERO, the transmission of the high-speed DDR clock starts. For a data lane, the high-speed entry sequence is the same as for clocklanes (LP01(TLPX) followed by LP00 (THS-prepare) and by THS-ZERO), but in addition, before the payload data there is a leader sequence (THS-SYNC value 8’h1D) that allow for the receiver synchronization. The transmission of such sequence requires the existence of a valid high-speed clock signal in the clock lane. When the high-speed request input is disabled, each lane leaves the high-speed data transmission mode. It is important that a clock lane must be in high-speed mode during the complete high-speed data transmission state of all the lanes. The clock lane must enter the high-speed mode before a high-speed data transmission (Tclk-pre) begins and it must not leave this state before all the lanes finish their respective high-speed (Tclk-post). The operation sequence when leaving the high-speed mode is also slightly different for data and clock lanes. For a clock lane, the high-speed transmission always ends with a HS-0 state (TCLK-trail), followed by the disabling of the high-speed driver, and enabling of low-power driver. As for a data lane, the transmission ends with the differential state opposite to the last bit transmitted (THS-trail), followed by the disabling of the high-speed driver, and enabling of the low-power driver driving Stop state in the lines (LP11) and returning to Control Mode.<br>
 
-![unname images](./pictures/picture/display/tx%20hs.jpeg)
+![](./pictures/picture/display/tx%20hs.jpeg)
 
 Figure 8-9 High Speed data reception
 
@@ -16128,7 +16128,7 @@ Table 8-3 Possible Escape Mode Sequences for Data Lanes
 In LPDT mode, the data can be transmitted by the protocol at low speed in Low-Power mode—high-speed drivers or receivers are off and low-power drivers or receivers are on. During LPDT, the protocol can pause by maintaining a Space state on the lines. The last state before exiting Escape mode is Mark-1—not considered as 1 bit—because it is followed by the Stop state.
 
 Data shall be encoded on the lines with the same Spaced-One-Hot code as used for the Entry Commands. This encoding allows data to be self-clocked and does not rely on the Clock Lane.<br>
-![unname images](./pictures/picture/display/lpdt.jpeg)
+![](./pictures/picture/display/lpdt.jpeg)
 
 Figure 8-10 LPDT example
 
@@ -16166,7 +16166,7 @@ d. Initial receiver side transmits LP10, followed by LP11, returning to Control 
 
 The turnaround procedure is the same for a Forward-to-Reverse direction or Reverse-to-Forward direction. However, in the Reverse-to-Forward direction, lane 0 only supports Escape Mode.<br>
 
-![unname images](./pictures/picture/display/turnaround.jpeg)
+![](./pictures/picture/display/turnaround.jpeg)
 
 Figure 8-11 Turnaround Timing Diagram
 
@@ -16199,7 +16199,7 @@ Repeat the above procedure to program subsequent test codes. Additionally, a tes
 
 Here shows a generic timing diagram for test operation. After a test code is effectively programmed, TESTDOUT[7:0] asynchronously outputs relevant data for that specific test code, whether it is pure read-back data or other meaningful signals.<br>
 
-![unname images](./pictures/picture/display/testinf.jpeg)
+![](./pictures/picture/display/testinf.jpeg)
 
 Figure 8-12 Testability Interface Timing Diagram
 
@@ -16480,7 +16480,7 @@ The procedure to setup and operate both PHYs is the following:
 [Figure 9-1-1](#Figure_9-1-1) isp core block diagram
 <a id=Figure_9-1-1></a>
 
-![unname images](./pictures/picture/isp/ISP.jpeg)
+![](./pictures/picture/isp/ISP.jpeg)
 
 ## 9.3 Function description
 
@@ -16676,7 +16676,7 @@ components
 <center>
 <a id=Figure_10-1-1></a>
 
-![unname images](./pictures/others/DPU.PNG) </center>
+![](./pictures/others/DPU.PNG) </center>
 
 ### 10.1.3 Features
 
@@ -16728,7 +16728,7 @@ The GDMA has the following features:
 <center>
 <a id=Figure_10-2-1></a>
 
-![描述](./pictures/gdma/gsdma_block.png)</center>
+![](./pictures/gdma/gsdma_block.png)</center>
 &#8195; &#8195;The sdma and gdma share one dma architecture, names as gsdma.the gsdma has 1 master data transfer interface and 1 slave config interface, the master interface is axi4 and the slave interface is apb2.0. Both the sdma and gdma access to the master interface through the arbiter and they share the base address of the register space.
 
 ### 10.2.4 Functional Description
@@ -17010,7 +17010,7 @@ K230 audio supports the following features:
 [Figure 11-1-1](#Figure_11-1-1) shows the block diagram of audio.
 <a id=Figure_11-1-1></a>
 
-![unname images](./pictures/audio/audio_block.png)
+![](./pictures/audio/audio_block.png)
 Audio is composed of 2 parts: audio_in_top and audio_DW_apb_i2s. audio_in_top(pdm_in_top) handles input PDM data as a PDM master receiver. audio_DW_apb_i2s is a synopsys IP which handles I2S data as both I2S master receiver and transmitter.
 Clock domains are colored in [Figure 11-1-1](#Figure_11-1-1) above. There are 2 clock domains in audio_top: audio_dev_clk and audio_pclk. pdm_clk_root is only used for smapling pdm data as a signal.<br>
 
@@ -17024,13 +17024,13 @@ Clock domains are colored in [Figure 11-1-1](#Figure_11-1-1) above. There are 2 
 
 1. Mono Mode<br>
 <a id="Figure_11-1-2"></a>Figure 11-1-2 PDM Mono Mode<br>
-![unname images](./pictures/audio/audio_image013.jpg)<br>
+![](./pictures/audio/audio_image013.jpg)<br>
 When configuring bit5-bit4 of register [pdm_channel_enable](#pdm_channel_enable) to 0x2, audio supports mono PDM audio captured by posedge of pdm_clk_root for left channel; When configuring bit5-bit4 to 0x3, audio supports mono PDM audio captured by negedge of pdm_clk_root for right channel.<br>
 In mono mode PDM channel number is bigger than 0 and equal or less than 4, if it is less than 4, then front channel serial number will be used, for example: if bit3-bit0 of register [pdm_channel_enable](#pdm_channel_enable) are configured to 0x3, then channel0~channel2 are enabled and 3 chip IOs will be used as PDM audio data IO, there is no other situation.<br>
 
 2. Stereo mode<br>
 <a id="Figure_11-1-3"></a>Figure 11-1-3 PDM Stereo Mode<br>
-![unname images](./pictures/audio/audio_image014.jpg)<br>
+![](./pictures/audio/audio_image014.jpg)<br>
 When configuring bit5 of register [pdm_channel_enable](#pdm_channel_enable) to 0x0, audio supports stereo PDM audio captured by posedge of pdm_clk_root for left channel and negedge of pdm_clk_root for right channel.<br>
 In stereo mode PDM channel number is bigger than 0 and equal or less than 8, if it is less than 8, it should be even number and front channel serial number will be used, for example: if bit3-bit0 of register [pdm_channel_enable](#pdm_channel_enable) are configured to 0x4, then channel0~channel3 are enabled and 2 chip IOs will be used as PDM audio data IO, there is no other situation.<br>
 
@@ -17041,15 +17041,15 @@ Data width of audio_in/audio_out is 32bits, and valid data width(32/24/20/16/12b
 
 1. Philips Mode<br>
 <a id="Figure_11-1-4"></a>Figure 11-1-4 I2S Philips Mode<br>
-![unname images](./pictures/audio/audio_image015.jpg)<br>
+![](./pictures/audio/audio_image015.jpg)<br>
 The data(audio_in/audio_out) is delayed by one i2s_sclk cycle compared with WS signals(i2s_ws_out). For WS signal i2s_ws_out, it goes low to indicate left channel and high to right channel.<br>
 2. Left Justified Mode<br>
 <a id="Figure_11-1-5"></a>Figure 11-1-5 I2S Left Justified Mode<br>
-![unname images](./pictures/audio/audio_image016.gif)<br>
+![](./pictures/audio/audio_image016.gif)<br>
 The data(audio_in/audio_out) starts sending the first bit at the same time when i2s_ws_out changes. For WS signal i2s_ws_out, it goes high to indicate left channel and low to right channel.<br>
 3. Right Justified Mode<br>
 <a id="Figure_11-1-6"></a>Figure 11-1-6 I2S Right Justified Mode<br>
-![unname images](./pictures/audio/audio_image017.gif)<br>
+![](./pictures/audio/audio_image017.gif)<br>
 The data(audio_in/audio_out) ends sending the last bit aligned to the transition edge of i2s_ws_out. For WS signal i2s_ws_out, it goes high to indicate left channel and low to right channel.<br>
 
 #### 11.1.4.2 Clock Description
@@ -17126,42 +17126,42 @@ Oversample rate is configured by [PDM_CONTROL_REG_1](#PDM_CONTROL_REG_1) bit0 or
 
 1. Connected to internal codec<br>
 <a id="Figure_11-1-7"></a>Figure 11-1-7 Connected to internal codec<br>
-![unname images](./pictures/audio/audio_image003.gif)<br>
+![](./pictures/audio/audio_image003.gif)<br>
 Set [PDM_CONTROL_REG_0](#PDM_CONTROL_REG_0) bit5(aud_codec_bypass) to 0x0 to use audio codec, bit0 pdm_en to 0x0 to gate pdm_clk and disable pdm. Set pdm_clk_enable([LS_CLKEN_CFG0](#LS_CLKEN_CFG0) bit13) to 0x0 to gate pdm_clk_root. Set [IER](#IER) to 0x1 to enable I2S, set [IRER](#IRER) to 0x1 to enable receiver, set [ITER](#ITER) to 0x1 to enable transmitter. sdi0 can be enabled by configuring [RER0](#RERx ), sdo0 can be enabled by configuring [TER0](#TERx ).<br>
 i2s_sclk and i2s_ws_out are connected to audio codec. Signal from external analog microphone is decoded by audio codec, and output as I2S format to sdi0 of I2S in audio; Signal from I2S in audio is transmitted through sdo0 of I2S to audio codec, codec encodes it and transmits it to external PA.<br>
 Digital IO is not used in this senario, and codec IO cannot be multiplexed with other function IO.
 
 2. Connected to external I2S microphone and codec<br>
 <a id="Figure_11-1-8"></a>Figure 11-1-8 Connected to external I2S microphone and codec<br>
-![unname images](./pictures/audio/audio_image004.gif)<br>
+![](./pictures/audio/audio_image004.gif)<br>
 Set [PDM_CONTROL_REG_0](#PDM_CONTROL_REG_0) bit5 aud_codec_bypass to 0x1 to not use audio codec, bit0 pdm_en to 0x0 to gate pdm_clk and disable pdm. Set pdm_clk_enable([LS_CLKEN_CFG0](#LS_CLKEN_CFG0) bit13) to 0x0 to gate pdm_clk_root. Set [IER](#IER) to 0x1 to enable I2S, set [IRER](#IRER) to 0x1 to enable receiver, set [ITER](#ITER) to 0x1 to enable transmitter. sdi0 and sdi1 can be enabled separately by configuring [RERx (for x = 0; x <= 1)](#RERx ), sdo0 and sdo1 can be enabled separately by configuring [TERx (for x = 0; x <= 1)](#TERx ).<br>
 Signal from external digital microphone is received by I2S sdi0/sdi1; Signal from I2S in audio is transmitted through sdo0/sdo1 of I2S to external coec and PA.<br>
 i2s_sclk outputs to IO32(IIS_CLK), i2s_ws_out outputs to IO33(IIS_WS), sdi0 inputs from IO34(IIS_D_IN0), sdi1 inputs from IO36(IIS_D_IN1), sdo0 outputs to IO35(IIS_D_OUT0, need to set [PDM_CONTROL_REG_0](#PDM_CONTROL_REG_0) bit7-bit6(audio_in_mode) to 0x2), sdo1 outputs to IO37(IIS_D_OUT1, need to set [PDM_CONTROL_REG_0](#PDM_CONTROL_REG_0) bit7-bit6(audio_in_mode) to 0x2).<br>
 
 3. Connected to external pdm microphone
 <a id="Figure_11-1-9"></a>Figure 11-1-9 Connected to external pdm microphone<br>
-![unname images](./pictures/audio/audio_image005.gif)<br>
+![](./pictures/audio/audio_image005.gif)<br>
 Set [PDM_CONTROL_REG_0](#PDM_CONTROL_REG_0) bit0(pdm_en) to 0x1 to enable pdm. Set aud_dev_clk_enable([LS_CLKEN_CFG0](#LS_CLKEN_CFG0) bit28) to 0x0 to gate aud_dev_clk, and set [IER](#IER) to 0x0 to disable I2S.<br>
 Signal from external digital microphone is received by pdm_in0/1/2/3 or pdm_in0/1/2 or pdm_in0/1 or pdm_in0(configured by [pdm_channel_enable](#pdm_channel_enable), ex: 0x8 for 8 channels with 4 IOs pdm_in0/1/2/3 double edge; 0x23 for 3 channels with 3 IOs pdm_in0/1/2 posedge edge).<br>
 pdm_clk outputs to IO26(PDM_CLK), pdm_in0 inputs from IO27/IO37(PDM_IN0；If IO37, need to set [PDM_CONTROL_REG_0](#PDM_CONTROL_REG_0) bit7-bit6(audio_in_mode) to other than 0x2), pdm_in1 inputs from IO28/IO35(PDM_IN1; If IO35, need to set [PDM_CONTROL_REG_0](#PDM_CONTROL_REG_0) bit7-bit6(audio_in_mode) to other than 0x2), pdm_in2 inputs from IO36(PDM_IN2), pdm_in3 inputs from IO34(PDM_IN3).<br>
 
 4. Connected to internal codec and external I2S codec
 <a id="Figure_11-1-10"></a>Figure 11-1-10 Connected to internal and external I2S codec<br>
-![unname images](./pictures/audio/audio_image006.gif)<br>
+![](./pictures/audio/audio_image006.gif)<br>
 Set [PDM_CONTROL_REG_0](#PDM_CONTROL_REG_0) bit5 aud_codec_bypass to 0x1 to not use audio codec, bit0 pdm_en to 0x0 to gate pdm_clk and disable pdm. Set pdm_clk_enable([LS_CLKEN_CFG0](#LS_CLKEN_CFG0) bit13) to 0x0 to gate pdm_clk_root. Set [IER](#IER) to 0x1 to enable I2S, set [IRER](#IRER) to 0x1 to enable receiver, set [ITER](#ITER) to 0x1 to enable transmitter. sdi0/sdi1 are enabled by configuring [RERx (for x = 0; x <= 1)](#RERx ), sdo0/sdo1 are enabled by configuring [TERx (for x = 0; x <= 1)](#TERx ).<br>
 Audio connect audio codec with I2S sdi0/sdo0, connect external I2S digital microphone with I2S sdi1, and connect external coec and PA with I2S sdo1.<br>
 i2s_sclk outputs to IO32(IIS_CLK) and is also connected to audio codec, i2s_ws_out outputs to IO33(IIS_WS) and is also connected to audio codec. sdi1 inputs from IO36(IIS_D_IN1), and sdo1 outputs to IO37(IIS_D_OUT1, need to set [PDM_CONTROL_REG_0](#PDM_CONTROL_REG_0) bit7-bit6(audio_in_mode) to 0x2). <br>
 
 5. Connected to internal codec and external pdm codec
 <a id="Figure_11-1-11"></a>Figure 11-1-11 Connected to internal and external pdm codec<br>
-![unname images](./pictures/audio/audio_image007.gif)<br>
+![](./pictures/audio/audio_image007.gif)<br>
 Set [PDM_CONTROL_REG_0](#PDM_CONTROL_REG_0) bit5(aud_codec_bypass) to 0x0 to use audio codec, bit0(pdm_en) to 0x1 to enable pdm. Set [IER](#IER) to 0x1 to enable I2S, set [IRER](#IRER) to 0x1 to enable receiver, set [ITER](#ITER) to 0x1 to enable transmitter. sdi0 can be enabled by configuring [RER0](#RERx ), sdo0 can be enabled by configuring [TER0](#TERx ).<br>
 Audio connect audio codec with I2S sdi0/sdo0. Signal from external pdm digital microphone is received by pdm_in0/1/2 or pdm_in0/1 or pdm_in0(configured by [pdm_channel_enable](#pdm_channel_enable), ex: 0x6 for 6 channels with 4 IOs pdm_in0/1/2/3 double edge; 0x22 for 2 channels with 2 IOs pdm_in0/1/2 posedge edge).<br>
 i2s_sclk and i2s_ws_out are connected to audio codec. pdm_clk outputs to IO26(PDM_CLK), pdm_in0 inputs from IO27/IO37(PDM_IN0；If IO37, need to set [PDM_CONTROL_REG_0](#PDM_CONTROL_REG_0) bit7-bit6(audio_in_mode) to other than 0x2), pdm_in1 inputs from IO28(PDM_IN1), pdm_in2 inputs from IO36(PDM_IN2).<br>
 
 6. Connected to external I2S microphone/codec and pdm microphone
 <a id="Figure_11-1-12"></a>Figure 11-1-12 Connected to external I2S microphone/codec and pdm microphone<br>
-![unname images](./pictures/audio/audio_image008.gif)<br>
+![](./pictures/audio/audio_image008.gif)<br>
 Set [PDM_CONTROL_REG_0](#PDM_CONTROL_REG_0) bit5 aud_codec_bypass to 0x1 to not use audio codec, bit0(pdm_en) to 0x1 to enable pdm. Set [IER](#IER) to 0x1 to enable I2S, set [IRER](#IRER) to 0x1 to enable receiver, set [ITER](#ITER) to 0x1 to enable transmitter. sdi0 and sdi1 can be enabled separately by configuring [RERx (for x = 0; x <= 1)](#RERx ), sdo0 and sdo1 can be enabled separately by configuring [TERx (for x = 0; x <= 1)](#TERx ).<br>
 Signal from external I2S digital microphone is received by I2S sdi0/sdi1; Signal from I2S in audio is transmitted through sdo0/sdo1 of I2S to external coec and PA. Signal from external PDM digital microphone is received by pdm_in0/1/2 or pdm_in0/1 or pdm_in0(configured by [pdm_channel_enable](#pdm_channel_enable), ex: 0x6 for 6 channels with 4 IOs pdm_in0/1/2/3 double edge; 0x22 for 2 channels with 2 IOs pdm_in0/1 posedge edge). If I2S sdi1 is used, pdm_in2 and pdm_in3 cannot be used; If I2S sdi1 is not used, pdm_in2 can be used and pdm_in3 cannot be used(if sdi0 is used).<br>
 i2s_sclk outputs to IO32(IIS_CLK), i2s_ws_out outputs to IO33(IIS_WS), sdi0 inputs from IO34(IIS_D_IN0), sdi1 inputs from IO36(IIS_D_IN1), sdo0 outputs to IO35(IIS_D_OUT0, need to set [PDM_CONTROL_REG_0](#PDM_CONTROL_REG_0) bit7-bit6(audio_in_mode) to 0x2), sdo1 outputs to IO37(IIS_D_OUT1, need to set [PDM_CONTROL_REG_0](#PDM_CONTROL_REG_0) bit7-bit6(audio_in_mode) to 0x2). pdm_clk outputs to IO26(PDM_CLK), pdm_in0 inputs from IO27/IO37(PDM_IN0；If IO37, need to set [PDM_CONTROL_REG_0](#PDM_CONTROL_REG_0) bit7-bit6(audio_in_mode) to other than 0x2), pdm_in1 inputs from IO28/IO35(PDM_IN1; If IO35, need to set [PDM_CONTROL_REG_0](#PDM_CONTROL_REG_0) bit7-bit6(audio_in_mode) to other than 0x2), pdm_in2 inputs from IO36(PDM_IN2), pdm_in3 inputs from IO34(PDM_IN3).<br>
@@ -17175,7 +17175,7 @@ Different input group in this senario:<br>
 
 7. Connected to internal codec, external I2S microphone/codec and pdm microphone
 <a id="Figure_11-1-13"></a>Figure 11-1-13 Connected to internal codec, external I2S microphone/codec and pdm microphone<br>
-![unname images](./pictures/audio/audio_image009.gif)<br>
+![](./pictures/audio/audio_image009.gif)<br>
 Set [PDM_CONTROL_REG_0](#PDM_CONTROL_REG_0) bit5 aud_codec_bypass to 0x0 to use audio codec, bit0(pdm_en) to 0x1 to enable pdm. Set [IER](#IER) to 0x1 to enable I2S, set [IRER](#IRER) to 0x1 to enable receiver, set [ITER](#ITER) to 0x1 to enable transmitter. sdi0 and sdi1 are enabled separately by configuring [RER0](#RERx ) and [RER1](#RERx ), sdo0 and sdo1 are enabled separately by configuring [TER0](#TERx ) and [TER1](#TERx ).<br>
 Audio connect audio codec with I2S sdi0/sdo0. Signal from external I2S digital microphone is received by I2S sdi1; Signal from I2S in audio is transmitted through sdo1 of I2S to external coec and PA. Signal from external PDM digital microphone is received by pdm_in0/1 or pdm_in0(configured by [pdm_channel_enable](#pdm_channel_enable), ex: 0x1 for 2 channels with 2 IOs pdm_in0/1 double edge; 0x22 for 2 channels with 2 IOs pdm_in0/1 posedge edge).<br>
 i2s_sclk outputs to IO32(IIS_CLK) and is also connected to audio codec, i2s_ws_out outputs to IO33(IIS_WS) and is also connected to audio codec. sdi1 inputs from IO36(IIS_D_IN1), and sdo1 outputs to IO37(IIS_D_OUT1, need to set [PDM_CONTROL_REG_0](#PDM_CONTROL_REG_0) bit7-bit6(audio_in_mode) to 0x2). pdm_clk outputs to IO26(PDM_CLK), pdm_in0 inputs from IO27/IO37(PDM_IN0；If IO37, need to set [PDM_CONTROL_REG_0](#PDM_CONTROL_REG_0) bit7-bit6(audio_in_mode) to other than 0x2), pdm_in1 inputs from IO28/IO35(PDM_IN1; If IO35, need to set [PDM_CONTROL_REG_0](#PDM_CONTROL_REG_0) bit7-bit6(audio_in_mode) to other than 0x2).<br>
@@ -18125,7 +18125,7 @@ When RX DMA is enabled, the data contents will be read from [RXDMA](#RXDMA) inst
 <div align=center>
 <a id=Figure_11-2-1></a>
 
-![unname images](./pictures/images/codec_block_diagram.jpg)
+![](./pictures/images/codec_block_diagram.jpg)
 
 </div>
 
@@ -18161,7 +18161,7 @@ When RX DMA is enabled, the data contents will be read from [RXDMA](#RXDMA) inst
 <div align=center>
 <a id=Figure_11-2-2></a>
 
-![unname images](./pictures/images/codec_MIC%20Diagram.jpg)
+![](./pictures/images/codec_MIC%20Diagram.jpg)
 
 </div>
 
@@ -18187,7 +18187,7 @@ The DC-blocking capacitor can be increased to lower the cut-off frequency for be
 <div align=center>
 <a id=Figure_11-2-3></a>
 
-![unname images](./pictures/images/Headphone%20Output%20Configuration.jpg)
+![](./pictures/images/Headphone%20Output%20Configuration.jpg)
 
 </div>
 
@@ -18205,7 +18205,7 @@ The out driver has a gain range from -39dB to +6dB with a tuning step of 1.5dB.
 <div align=center>
 <a id=Figure_11-2-4></a>
 
-![unname images](./pictures/images/ADC_filter_performance.jpg)
+![](./pictures/images/ADC_filter_performance.jpg)
 
 </div>
 
@@ -18214,7 +18214,7 @@ The out driver has a gain range from -39dB to +6dB with a tuning step of 1.5dB.
 <div align=center>
 <a id=Figure_11-2-5></a>
 
-![unname images](./pictures/images/DAC%20filter%20performance.jpg)
+![](./pictures/images/DAC%20filter%20performance.jpg)
 
 </div>
 
@@ -18226,7 +18226,7 @@ The typical connection of Innosilicon Codec is shown in the following figure.Cus
 <div align=center>
 <a id=Figure_11-2-6></a>
 
-![unname images](./pictures/images/PCB%20Layout.jpg)
+![](./pictures/images/PCB%20Layout.jpg)
 
 </div>
 
@@ -19101,7 +19101,7 @@ The ALC has two modes to control the gain of the PGA. If we use the register 0x4
 [Figure 12-1-1](#Figure_12-1-1) The I2C Controller Block Diagram
 <a id=Figure_12-1-1></a>
 
-![图片描述](./pictures/chapter/12/12-1-1.png)<br>
+![](./pictures/chapter/12/12-1-1.png)<br>
 
 The following define the file names and functions of the blocks in Figure 12-1-1:<br>
 
@@ -19136,7 +19136,7 @@ The following define the file names and functions of the blocks in Figure 12-1-1
 [Figure 12-1-2](#Figure_12-1-2) START and STOP Condition
 <a id=Figure_12-1-2></a>
 
-![图片描述](./pictures/chapter/12/12-1-2.png)<br>
+![](./pictures/chapter/12/12-1-2.png)<br>
 
 ##### 12.1.4.1.2 Addressing Slave Protocol
 
@@ -19146,13 +19146,13 @@ During the 7-bit address format, the first seven bits (bits 7:1) of the first by
 
 Figure 12-1-3 7-bit Address Format<br>
 
-![图片描述](./pictures/chapter/12/12-1-3.png)<br>
+![](./pictures/chapter/12/12-1-3.png)<br>
 
 - 10-bit Address Format<br>
 
 During 10-bit addressing, two bytes are transferred to set the 10-bit address. The transfer of the first byte contains the following bit definition. The first five bits (bits 7:3) notify the slaves that this is a 10-bit transfer followed by the next two bits (bits 2:1), which set the slaves address bits 9:8, and the LSB bit (bit 0) is the R/W bit. The second byte transferred sets bits 7:0 of the slave address. Figure 12-1-4 shows the 10-bit address format.<br>
 
-![图片描述](./pictures/chapter/12/12-1-4.png)<br>
+![](./pictures/chapter/12/12-1-4.png)<br>
 
 Figure 12-1-4 10-bit Address Format<br>
 
@@ -19166,7 +19166,7 @@ All data is transmitted in byte format, with no limit on the number of bytes tra
 
 If the master-transmitter is transmitting data as shown in Figure 12-1-5, then the slave-receiver responds to the master-transmitter with an acknowledge pulse after every byte of data is received.<br>
 
-![图片描述](./pictures/chapter/12/12-1-5.png)<br>
+![](./pictures/chapter/12/12-1-5.png)<br>
 
 Figure 12-1-5 Master-Transmitter Protocol<br>
 
@@ -19174,7 +19174,7 @@ Figure 12-1-5 Master-Transmitter Protocol<br>
 
 If the master is receiving data as shown in Figure 12-1-6, then the master responds to the slave-transmitter with an acknowledge pulse after a byte of data has been received, except for the last byte. This is the way the master-receiver notifies the slave-transmitter that this is the last byte. The slave-transmitter relinquishes the SDA line after detecting the No Acknowledge (NACK) so that the master can issue a STOP condition.<br>
 
-![图片描述](./pictures/chapter/12/12-1-6.png)<br>
+![](./pictures/chapter/12/12-1-6.png)<br>
 
 Figure 12-1-6 Master-Receiver Protocol<br>
 
@@ -19184,7 +19184,7 @@ Figure 12-1-6 Master-Receiver Protocol<br>
 
 This protocol consists of seven zeros being transmitted followed by a 1, as illustrated in Figure 12-1-7. This allows the processor that is polling the bus to under-sample the address phase until 0 is detected. Once the microcontroller detects a 0, it switches from the under sampling rate to the correct rate of the master.<br>
 
-![图片描述](./pictures/chapter/12/12-1-7.png)<br>
+![](./pictures/chapter/12/12-1-7.png)<br>
 
 Figure 12-1-7 START BYTE Transfer<br>
 
@@ -19202,15 +19202,15 @@ A hardware receiver does not respond to the START BYTE because it is a reserved 
 
 &#8195; &#8195;The component generates a STOP on the bus whenever the Tx FIFO becomes empty. If RESTART generation capability is enabled, the component generates a RESTART when the direction of the transfer in the Tx FIFO commands changes from Read to Write or vice-versa; if RESTART is not enabled, a STOP followed by a START is generated in this situation.<br>
 
-![图片描述](./pictures/chapter/12/12-1-8.png)<br>
+![](./pictures/chapter/12/12-1-8.png)<br>
 
 Figure 12-1-8 IC_DATA_CMD Register<br>
 
-![图片描述](./pictures/chapter/12/12-1-9.png)<br>
+![](./pictures/chapter/12/12-1-9.png)<br>
 
 Figure 12-1-9 Master Transmitter — Tx FIFO Becomes Empty<br>
 
-![图片描述](./pictures/chapter/12/12-1-10.png)<br>
+![](./pictures/chapter/12/12-1-10.png)<br>
 
 Figure 12-1-10 Master Receiver — Tx FIFO Becomes Empty<br>
 
@@ -19220,7 +19220,7 @@ Figure 12-1-10 Master Receiver — Tx FIFO Becomes Empty<br>
 
 &#8195; &#8195;All masters then count off their high time, and the master with the shortest high time transitions the SCL line to 0. The masters then counts out their low time and the one with the longest low time forces the other master into a HIGH wait state. Therefore, a synchronized SCL clock is generated, which is illustrated in Figure 12-1-11. Optionally, slaves may hold the SCL line low to slow down the timing on the I2C bus.<br>
 
-![图片描述](./pictures/chapter/12/12-1-11.png)<br>
+![](./pictures/chapter/12/12-1-11.png)<br>
 
 Figure 12-1-11 Multi-Master Clock Synchronization<br>
 
@@ -19235,7 +19235,7 @@ Figure 12-1-11 Multi-Master Clock Synchronization<br>
 - IC_HS_SCL_HCNT<br>
 - IC_HS_SCL_LCNT<br>
 
-![图片描述](./pictures/chapter/12/12-1-12.png)<br>
+![](./pictures/chapter/12/12-1-12.png)<br>
 
 Figure 12-1-12 Impact of SCL Rise Time and Fall Time on Generated SCL<br>
 
@@ -19243,7 +19243,7 @@ Figure 12-1-12 Impact of SCL Rise Time and Fall Time on Generated SCL<br>
 
 &#8195; &#8195;The host processor accesses data, control, and status information on the I2C peripheral through the AMBA APB 2.0 interface. This peripheral supports APB data bus widths of 32 bits. Figure 12-1-13 shows the read/write buses:<br>
 
-![图片描述](./pictures/chapter/12/12-1-13.png)<br>
+![](./pictures/chapter/12/12-1-13.png)<br>
 
 Figure 12-1-13 Read/Write Buses Between the DW_apb and an APB Slave<br>
 
@@ -19251,7 +19251,7 @@ Figure 12-1-13 Read/Write Buses Between the DW_apb and an APB Slave<br>
 
 &#8195; &#8195;As illustrated in Figure 12-1-14, the I2C interface consists of two wires, a clock (SCL) and data (SDA). For high-speed systems, the names are SCLH and SDAH. For high-speed mode, a current source pull-up may be used on the SCLH line. It is enabled during some active master transactions. The SDA and SDAH connections are the same at any speed. There are no special connections required for the DesignWare APB slave interface side of the I2C.<br>
 
-![图片描述](./pictures/chapter/12/12-1-14.png)<br>
+![](./pictures/chapter/12/12-1-14.png)<br>
 
 Figure 12-1-14 I/O Connection to I2C Interface<br>
 
@@ -20335,19 +20335,19 @@ Table 12-1-65 I2C Interface Description<br>
 
 The flow diagram in Figure 12-1-15 shows a programming example for the I2C controller Master.<br>
 
-![图片描述](./pictures/chapter/12/12-1-15.png)<br>
+![](./pictures/chapter/12/12-1-15.png)<br>
 
 Figure 12-1-15 Flowchart for I2C controller Master<br>
 
 The flow diagram in Figure 12-1-16 shows a programming example for the I2C controller master in standard mode, fast mode, or fast mode plus with 7-bit addressing.<br>
 
-![图片描述](./pictures/chapter/12/12-1-16.png)<br>
+![](./pictures/chapter/12/12-1-16.png)<br>
 
 Figure 12-1-16 Flowchart for I2C controller Master in Standard Mode, Fast Mode, or Fast Mode Plus<br>
 
 The flow diagram in Figure 12-1-17 shows a programming example for I2C controller as master with TAR address update. This flow shows how the MST_ON_HOLD interrupt is used when the software needs information from the hardware to safely update the TAR address.<br>
 
-![图片描述](./pictures/chapter/12/12-1-17.png)<br>
+![](./pictures/chapter/12/12-1-17.png)<br>
 
 Figure 12-1-17 Flowchart for I2C controller Master with TAR Address Update<br>
 
@@ -20355,7 +20355,7 @@ Figure 12-1-17 Flowchart for I2C controller Master with TAR Address Update<br>
 
 The flow diagram in Figure 12-1-18 shows a programming example for SCL and SDA bus recovery.<br>
 
-![图片描述](./pictures/chapter/12/12-1-18.png)<br>
+![](./pictures/chapter/12/12-1-18.png)<br>
 
 Figure 12-1-18 Flowchart for SCL and SDA Bus Recovery<br>
 
@@ -20363,7 +20363,7 @@ Figure 12-1-18 Flowchart for SCL and SDA Bus Recovery<br>
 
 Figure 12-1-19 shows a programming flow in the master to initiate a Device ID read.<br>
 
-![图片描述](./pictures/chapter/12/12-1-19.png)<br>
+![](./pictures/chapter/12/12-1-19.png)<br>
 
 Figure 12-1-19 Flowchart for Reading a Device ID<br>
 
@@ -20373,7 +20373,7 @@ As the Device ID consists of 3 bytes, the user must issue 3 read commands in IC_
 
 Figure 12-1-20 shows a programming flow for SMBus timeout in master mode.<br>
 
-![图片描述](./pictures/chapter/12/12-1-20.png)<br>
+![](./pictures/chapter/12/12-1-20.png)<br>
 
 Figure 12-1-20 SMBUS Timeout Programming Flow in Master Mode<br>
 
@@ -20381,7 +20381,7 @@ Figure 12-1-20 SMBUS Timeout Programming Flow in Master Mode<br>
 
 Figure 12-1-21 shows the programming flow for an ARP master.<br>
 
-![图片描述](./pictures/chapter/12/12-1-21.png)<br>
+![](./pictures/chapter/12/12-1-21.png)<br>
 
 Figure 12-1-21 ARP Master Programming Flow<br>
 
@@ -20466,7 +20466,7 @@ Programmable Transmitter Holding Register Empty (THRE) Interrupt Mode to increas
 - Serial infrared support – For integration in systems where Infrared SIR serial data format is required, the UART  can be configured for a software-programmable IrDA SIR Mode. If this mode is not selected, only the UART (RS232 standard) serial data format is available.<br>
 - Increase built-in diagnostic capabilities – To increase the built-in diagnostic capabilities of the UART, the Modem Control Loopback Mode has been extended. Modem Status bits actually reflect Modem Control Register deltas, as well as the bits themselves. Additionally, when FIFOs and Auto Flow Control Mode are selected and enabled, the Modem Control RTS is internally looped back to the CTS in order to control the transmitter, which allows local testing of the Auto CTS mode. Furthermore, the controllability of rts_n through the receiver FIFO threshold can be observed using the RTS Modem Status bit, which allows local verification of the Auto RTS mode.<br>
 
-![图片描述](./pictures/chapter/12/12-2-1.png)<br>
+![](./pictures/chapter/12/12-2-1.png)<br>
 
 Figure 12-2-1 UART Functional Block Diagram<br>
 
@@ -20499,7 +20499,7 @@ This block can also have optional clock gate enable outputs—uart_lp_req_pclk f
 
 &#8195; &#8195;Because the serial communication between the UART and a selected device is asynchronous, additional bits (start and stop) are added to the serial data to indicate the beginning and end. Utilizing these bits allows two devices to be synchronized. This structure of serial data—accompanied by start and stop bits—is referred to as a character, as shown in Figure 12-2-2.<br>
 
-![图片描述](./pictures/chapter/12/12-2-2.png)<br>
+![](./pictures/chapter/12/12-2-2.png)<br>
 
 Figure 12-2-2 Serial Data Format<br>
 
@@ -20510,7 +20510,7 @@ To ensure stability on the line, the receiver samples the serial input data at a
 Together with serial input debouncing, this sampling helps to avoid the detection of false start bits. Short glitches are filtered out by debouncing, and no transition is detected on the line. If a glitch is wide enough to avoid filtering by debouncing, a falling edge is detected. However, a start bit is detected only if the line is again sampled low after half a bit time has elapsed.<br>
 Figure 12-2-3 shows the sampling points of the first two bits in a serial character.<br>
 
-![图片描述](./pictures/chapter/12/12-2-3.png)<br>
+![](./pictures/chapter/12/12-2-3.png)<br>
 
 Figure 12-2-3 Receiver Serial Data Sample Points<br>
 
@@ -20518,7 +20518,7 @@ Figure 12-2-3 Receiver Serial Data Sample Points<br>
 
 &#8195; &#8195;The UART can be configured to have 9-bit data transfer in both transmit and receive mode. The 9th bit in the character appears after the 8th bit and before the parity bit in the character. Figure 12-2-4 shows the serial transmission for a character in which D8 represents the 9th bit and also shows general serial transmission in the 9-bit mode.<br>
 
-![图片描述](./pictures/chapter/12/12-2-4.png)<br>
+![](./pictures/chapter/12/12-2-4.png)<br>
 
 Figure 12-2-4 9-Bit Character<br>
 
@@ -20544,7 +20544,7 @@ Configuration of the UART for 9-bit data transfer does the following:<br>
 In transmit mode 0, the address is programmed in the Transmit Address Register (TAR) register and data is written into the Transmit Holding Register (THR) or the Shadow Transmit Holding Register (STHR). The 9th bit of the THR and STHR register is not applicable in this mode.<br>
 Figure 12-2-5 illustrates the transmission of address and data based on SEND_ADDR (LCR_EXT[2]), Halt Tx, and TxFIFO/THR empty conditions.<br>
 
-![图片描述](./pictures/chapter/12/12-2-5.png)<br>
+![](./pictures/chapter/12/12-2-5.png)<br>
 
 Figure 12-2-5 Auto Address Transmit Flow Chart<br>
 
@@ -20564,7 +20564,7 @@ In transmit mode 1, THR and STHR registers are of 9-bit wide and both address an
 In the hardware address match receive mode, the UART matches the received character with the address programmed in the Receive Address register (RAR), if the 9th bit of the received character is set to 1. If the received address is matched with the programmed address in RAR register, then subsequent data bytes (with 9th bit set to 0) are pushed into the RxFIFO. If the address matching fails, then UART discards further data characters until a matching address is received.<br>
 Figure 12-2-6 illustrates the flow chart for the reception of data bytes based on the address matching feature.<br>
 
-![图片描述](./pictures/chapter/12/12-2-6.png)<br>
+![](./pictures/chapter/12/12-2-6.png)<br>
 
 Figure 12-2-6 Hardware Address Match Receive Mode<br>
 
@@ -20600,7 +20600,7 @@ Configuration of the UART for RS485 interface does the following:<br>
 Hardware ensures that these values are met for DE assertion and DE deassertion before/after active data transmission.<br>
 In Figure 12-2-7, t1 represents DE assertion time and t2 represents DE de-assertion time. Note that for simplicity only one data is illustrated in Figure 12-2-7; however, DE will not get de-asserted if there are more data characters in transmit FIFO. DE gets de-asserted only after all the data characters are transmitted.<br>
 
-![图片描述](./pictures/chapter/12/12-2-7.png)<br>
+![](./pictures/chapter/12/12-2-7.png)<br>
 
 Figure 12-2-7 DE Assertion and De-Assertion<br>
 
@@ -20664,7 +20664,7 @@ UART inserts the wait state (as programmed in TAT[31:16] times serial clock) bef
 transmit mode from receive mode as shown in the Figure 12-2-8 (applicable only when TCR[4:3] =1 or 2
 (XFER_MODE).)<br>
 
-![图片描述](./pictures/chapter/12/12-2-8.png)<br>
+![](./pictures/chapter/12/12-2-8.png)<br>
 
 Figure 12-2-8 DE RE to DE Turnaround Time<br>
 
@@ -20672,7 +20672,7 @@ UART inserts the wait state (as programmed in TAT[15:0] times serial clock) befo
 receive mode from transmit mode as shown in the Figure 12-2-9 (applicable only when TCR[4:3] =1 or 2
 (XFER_MODE).)<br>
 
-![图片描述](./pictures/chapter/12/12-2-9.png)<br>
+![](./pictures/chapter/12/12-2-9.png)<br>
 
 Figure 12-2-9 DE to RE Turnaround Time<br>
 3. Hardware-Controlled Half Duplex Mode – In this mode, XFER_MODE of TCR is set to 2<br>
@@ -20841,7 +20841,7 @@ As shown in the Figure 12-2-10, the fractional baud clock is generated between N
 generate the fractional baud rate of 1.75 to achieve the divisor baud rate of 892857 with 0% frequency error
 compared to 12.49% frequency error in integer baud clock generator.<br>
 
-![图片描述](./pictures/chapter/12/12-2-10.png)<br>
+![](./pictures/chapter/12/12-2-10.png)<br>
 
 Figure 12-2-10 Example of Integer and Fractional Division Over 16 Clock Periods<br>
 
@@ -20879,7 +20879,7 @@ pulses energizing the photo transistor base of the IrDA receiver, which pulls it
 transistor output is then fed to the UART sir_in port, which gives it the correct UART polarity.<br>
 Figure 12-2-11 shows the timing diagram for the IrDA SIR data format in comparison to standard serial format.<br>
 
-![图片描述](./pictures/chapter/12/12-2-11.png)<br>
+![](./pictures/chapter/12/12-2-11.png)<br>
 
 Figure 12-2-11 IrDA SIR Data Format<br>
 
@@ -20908,14 +20908,14 @@ transmission and reception; this 10ms delay must be generated by software.<br>
 &#8195; &#8195;You can configure the UART to implement FIFOs that buffer transmit and receive data.<br>
 Figure 12-2-12 shows the timing diagram for both asynchronous and synchronous RAMs.<br>
 
-![图片描述](./pictures/chapter/12/12-2-12.png)<br>
+![](./pictures/chapter/12/12-2-12.png)<br>
 
 Figure 12-2-12 Timing for RAM Reads<br>
 
 Similarly, you can use synchronous RAM for writes, which registers the data at the current address out.<br>
 Figure 12-2-13 shows the timing diagram for RAM writes.<br>
 
-![图片描述](./pictures/chapter/12/12-2-13.png)<br>
+![](./pictures/chapter/12/12-2-13.png)<br>
 
 Figure 12-2-13 Timing for RAM Writes<br>
 
@@ -21001,7 +21001,7 @@ worst_case_idle_duration = sync_delay + (15 * bclk_period)<br>
 The worst_case_idle_duration can be added to the programmed STOP bit duration to give the overall STOP bit period.<br>
 Figure 12-2-14 illustrates an example of character finish to character start delay.<br>
 
-![图片描述](./pictures/chapter/12/12-2-14.png)<br>
+![](./pictures/chapter/12/12-2-14.png)<br>
 
 Figure 12-2-14 Character Finish to Character Start Delay<br>
 
@@ -21055,7 +21055,7 @@ Table 12-2-3 Interrupt Control Functions (Continued)<br>
 &#8195; &#8195;The UART has a 16750-compatible Auto RTS and Auto CTS serial data flow control mode. It can be enabled with the Modem Control Register (MCR[5]).<br>
 Figure 12-2-15 shows a block diagram of the Auto Flow Control functionality.<br>
 
-![图片描述](./pictures/chapter/12/12-2-15.png)<br>
+![](./pictures/chapter/12/12-2-15.png)<br>
 
 Figure 12-2-15 Auto Flow Control Block Diagram<br>
 
@@ -21088,7 +21088,7 @@ Once the receiver FIFO becomes completely empty by reading the Receiver Buffer R
 rts_n again becomes active (low), signalling the other UART to continue sending data.<br>
 Figure 12-2-16 shows a timing diagram of the Auto RTS operation.
 
-![图片描述](./pictures/chapter/12/12-2-16.png)<br>
+![](./pictures/chapter/12/12-2-16.png)<br>
 Figure 12-2-16 Auto RTS Timing<br>
 2. Auto CTS – becomes active when the following occurs:<br>
 
@@ -21114,7 +21114,7 @@ When using the “FIFO full” status, software can poll this before each write 
 When everything else is selected, if the FIFOs are disabled using FCR[0], Auto Flow Control is also disabled. When Auto CTS is not implemented or disabled, the transmitter is unaffected by cts_n.<br>
 Figure 12-2-17 illustrates a timing diagram that shows the Auto CTS operation.<br>
 
-![图片描述](./pictures/chapter/12/12-2-17.png)<br>
+![](./pictures/chapter/12/12-2-17.png)<br>
 
 Figure 12-2-17 Auto CTS Timing<br>
 
@@ -21127,7 +21127,7 @@ The UART has a Programmable THRE Interrupt mode which increases system performan
 
 When FIFOs and THRE mode are implemented and enabled, the THRE Interrupts and dma_tx_req_n are active at, and below, a programmed transmitter FIFO empty threshold level, as opposed to empty, as shown in the flowchart in the figure below.<br>
 
-![图片描述](./pictures/chapter/12/12-2-18.png)<br>
+![](./pictures/chapter/12/12-2-18.png)<br>
 
 Figure 12-2-18 Flowchart of Interrupt Generation for Programmable THRE Interrupt Mode<br>
 
@@ -21171,7 +21171,7 @@ Note, the clock gate enable assertion does not occur in the following modes of o
 
 For example, assume a UART that is configured to have a single clock (pclk) and is programmed to transmit and receive characters of 7 bits (1 start bit, 5 data bits and 1 stop bit) and the baud clock divisor is set to 1. Therefore, the uart_lp_req_pclk signal is asserted if the transmit and receive pipeline is clear, no activity has occurred and the modem control input signals have not changed for 112 (7 × 16) pclk cycles.Figure 12-2-19 illustrates this example.<br>
 
-![图片描述](./pictures/chapter/12/12-2-19.png)<br>
+![](./pictures/chapter/12/12-2-19.png)<br>
 
 Figure 12-2-19 Clock Gate Enable Timing<br>
 
@@ -21190,7 +21190,7 @@ The time taken for the clock(s) to resume is important in preventing receive dat
 Thus, if eight or more sclk periods pass before the serial clock starts up again, the UART can get out of synchronization with the serial data it is receiving; that is, the receiver can sample into the second bit period, and if it is still 0, the receiver uses this as the start bit, and so on.<br>
 In order to avoid this problem, the clock should be resumed within five clock periods of the baud clock, which is the same as sclk if the baud divisor is set to 1; this is worst-case. If the divisor is greater, it gives a greater number of sclk cycles available before the clock must resume. This means a sample point at the 13 baud clock (at the latest) out of the 16 that are transmitted for each bit period of the character in non-SIR mode.Figure 3-26 shows the timing diagram that illustrates the previous scenario.<br>
 
-![图片描述](./pictures/chapter/12/12-2-20.png)<br>
+![](./pictures/chapter/12/12-2-20.png)<br>
 
 Figure 12-2-20 Resuming Clock(s) After Low Power Mode Timing<br>
 
@@ -21269,14 +21269,14 @@ The block is broken into a number of transactions, each initiated by a request f
 Figure 12-2-21 shows a single block transfer, where the block size programmed into the DMA Controller is 12
 and the burst transaction length is set to 4.<br>
 
-![图片描述](./pictures/chapter/12/12-2-21.png)<br>
+![](./pictures/chapter/12/12-2-21.png)<br>
 
 Figure 12-2-21 Breakdown of DMA Transfer into Burst Transactions<br>
 
 In this case, the block size is a multiple of the burst transaction length. Therefore, the DMA block transfer consists of a series of burst transactions. If the UART makes a transmit request to this channel, four data items are written to the UART transmit FIFO. Similarly, if the UART makes a receive request to this channel, four data items are read from the UART receive FIFO. Three separate requests must be made to this DMA channel before all twelve data items are written or read.<br>
 When the block size programmed into the DMA Controller is not a multiple of the burst transaction length, as shown in Figure 12-2-22, a series of burst transactions followed by single transactions are needed to complete the block transfer.<br>
 
-![图片描述](./pictures/chapter/12/12-2-22.png)<br>
+![](./pictures/chapter/12/12-2-22.png)<br>
 
 Figure 12-2-22 Breakdown of DMA Transfer into Single and Burst Transactions<br>
 
@@ -22068,14 +22068,14 @@ Table 12-2-48 UART Interface Description<br>
 &#8195; &#8195;The flow diagram in Figure 12-2-23 shows the programming sequence for setting up the
 UART for transmission.<br>
 
-![图片描述](./pictures/chapter/12/12-2-23.png)<br>
+![](./pictures/chapter/12/12-2-23.png)<br>
 
 Figure 12-2-23 Flowchart for UART Transmit Programming Example<br>
 
 The flow diagram in Figure 12-2-24 shows the programming sequence for setting up the UART for
 reception.<br>
 
-![图片描述](./pictures/chapter/12/12-2-24.png)<br>
+![](./pictures/chapter/12/12-2-24.png)<br>
 
 Figure 12-2-24 Flowchart for UART Receive Programming Example<br>
 
@@ -22125,13 +22125,13 @@ Program the TCR register to set the XFER_MODE (1), DE_POL (polarity of 'de' sign
 
 1. Transmit Mode 0
 
-    ![图片描述](./pictures/chapter/12/12-2-25.png)<br>
+    ![](./pictures/chapter/12/12-2-25.png)<br>
 
     Figure 12-2-25 Auto Address Transmit Mode<br>
 
 2. Transmit Mode 1
 
-    ![图片描述](./pictures/chapter/12/12-2-26.png)<br>
+    ![](./pictures/chapter/12/12-2-26.png)<br>
 
     Figure 12-2-26 Normal Transmit Mode Programming Flow<br>
 
@@ -22139,13 +22139,13 @@ Program the TCR register to set the XFER_MODE (1), DE_POL (polarity of 'de' sign
 For setting up UART in hardware address match receive mode, follow the programming sequence
 mentioned in Figure 12-2-24 and additional steps as mentioned in Figure 12-2-27.
 
-    ![图片描述](./pictures/chapter/12/12-2-27.png)<br>
+    ![](./pictures/chapter/12/12-2-27.png)<br>
 
     Figure 12-2-27 Hardware Address Match Receive Programming Flow<br>
 
 4. Software Address Match Receive mode
 
-    ![图片描述](./pictures/chapter/12/12-2-28.png)<br>
+    ![](./pictures/chapter/12/12-2-28.png)<br>
 
     Figure 12-2-28 Software Address Match Receive Programming Mode<br>
 
@@ -22177,7 +22177,7 @@ mentioned in Figure 12-2-24 and additional steps as mentioned in Figure 12-2-27.
 [Figure 12-3-1](#Figure_12-3-1) shows the block diagram for the SPI.
 <a id=Figure_12-3-1></a>
 
-![unname images](./pictures/chapter/2/2-1.png)
+![](./pictures/chapter/2/2-1.png)
 
 ### 12.3.3 Function Desrciption
 
@@ -22187,7 +22187,7 @@ The clock polarity (SCPOL) configuration parameter determines whether the inacti
 
 When the configuration parameter SCPH = 0, data transmission begins on the falling edge of the slave select signal. The first data bit is captured by the peripherals on the first edge of the serial clock; therefore, valid data must be present on the txd and rxd lines prior to the first serial clock edge.
 Figure 12-3-2 shows a timing diagram for a single SPI data transfer with SCPH = 0. The serial clock is shown for configuration parameters SCPOL = 0 and SCPOL = 1.
-![unname images](./pictures/chapter/2/2-3.png)
+![](./pictures/chapter/2/2-3.png)
 Figure 12-3-2 SPI Serial Format (SCPH)
 
 The meanings of the abbreviations are as follows:
@@ -22199,11 +22199,11 @@ desired operation mode is done by configuring CTRLR0 field of the SSTE register:
 - When CTRLR0 field of the SSTEregister is programmed to 1, SPI toggles the slave select signal
 between frames, and the serial clock is held to its default value while the slave select signal is active;
 this operating mode is illustrated in Figure 12-3-3
-![unname images](./pictures/chapter/2/2-4.png)
+![](./pictures/chapter/2/2-4.png)
 Figure 12-3-3 Serial Format Continuous Transfers (SCPH = 0) when CTRLR0.SSTE = 1
 - When CTRLR0 field of the SSTE register is programmed to 0, the slave select signal stays low and the
 serial clock runs continuously for the duration of the transfer; this operating mode is illustrated in Figure 12-3-4.
-![unname images](./pictures/chapter/2/2-5.png)
+![](./pictures/chapter/2/2-5.png)
 Figure 12-3-4 Serial Format Continuous Transfers (SCPH = 0) when CTRLR0.SSTE = 0
 
 When the configuration parameter SCPH = 1, both master and slave peripherals begin transmitting data on
@@ -22212,7 +22212,7 @@ the first serial clock edge after the slave select line is activated. The first 
 the serial clock. During continuous data frame transfers, the slave select line may be held active-low until
 the last bit of the last frame has been captured.
 Figure 12-3-5 shows the timing diagram for the SPI format when the configuration parameter SCPH = 1.
-![unname images](./pictures/chapter/2/2-6.png)
+![](./pictures/chapter/2/2-6.png)
 Figure 12-3-5 SPI Serial Format (SCPH = 1)]
 
 Continuous data frames are transferred in the same way as single frames, with the MSB of the next frame
@@ -22220,13 +22220,13 @@ following directly after the LSB of the current frame. The slave select signal i
 the transfer.
 Figure 12-3-6 shows the timing diagram for continuous SPI transfers when the configuration parameter
 SCPH = 1.
-![unname images](./pictures/chapter/2/2-7.png)
+![](./pictures/chapter/2/2-7.png)
 Figure 12-3-6 SPI Serial Format Continuous Transfer (SCPH = 1)
 
 For transmit and receive transfers (transfer mode field (11:10) of the Control Register 0 = 2'b00), data transmitted from the SPI to the external serial device is written into the transmit FIFO.
 Data received from the external serial device into the SPI is pushed into the receive FIFO.
 Figure 12-3-7 shows the FIFO levels prior to the beginning of a serial transfer and the FIFO levels on completion of the transfer. In this example, two data words are transmitted from the SPI to the external serial device in a continuous transfer. The external serial device also responds with two data words for the SPI.
-![unname images](./pictures/chapter/2/2-8.png)
+![](./pictures/chapter/2/2-8.png)
 Figure 12-3-7 FIFO Status for Transmit & Receive Transfers ]
 
 For transmit only transfers (transfer mode field (11:10) of the Control Register 0 = 2'b01), data transmitted
@@ -22235,7 +22235,7 @@ the external serial device is deemed invalid, it is not stored in the SPI receiv
 Figure 12-3-8 shows the FIFO levels prior to the beginning of a serial transfer and the FIFO levels on
 completion of the transfer. In this example, two data words are transmitted from the SPI to the
 external serial device in a continuous transfer.
-![unname images](./pictures/chapter/2/2-9.png)
+![](./pictures/chapter/2/2-9.png)
 Figure 12-3-8 FIFO Status for Transmit Only SPI Transfers
 
 For receive only transfers (transfer mode field (11:10) of the Control Register 0 = 2'b10), data transmitted
@@ -22246,7 +22246,7 @@ pushed into the receive FIFO.
 Figure 12-3-9 shows the FIFO levels prior to the beginning of a serial transfer and the FIFO levels on
 completion of the transfer. In this example, two data words are received by the SPI from the external
 serial device in a continuous transfer.
-![unname images](./pictures/chapter/2/2-10.png)
+![](./pictures/chapter/2/2-10.png)
 Figure 12-3-9 FIFO Status for Receive Only SPI Transfers
 
 For eeprom_read transfers (transfer mode field [11:10] of the Control Register 0 = 2‘b11), opcode and/or
@@ -22257,7 +22257,7 @@ Figure 12-3-10 shows the FIFO levels prior to the beginning of a serial transfer
 completion of the transfer. In this example, one opcode and an upper and lower address are transmitted to
 the EEPROM device, and eight data frames are read from the EEPROM device and stored in the receive
 FIFO of the SPI master.
-![unname images](./pictures/chapter/2/2-11.png)
+![](./pictures/chapter/2/2-11.png)
 Figure 12-3-10 FIFO Status for EEPROM Read Transfer Mode
 
 #### 12.3.3.2 RXD Sample Delay
@@ -22267,7 +22267,7 @@ The SPI uses RX_SAMPLE_DLY register to change the sampling point of rxd signal.
 
 - If RX_SAMPLE_DLY field of the SE register is set to 0, then SPI delays the sampling point by the programmed number of ssi_clk cycles.
 - If RX_SAMPLE_DLY field of the SE register is set to 1, then SPI delays sampling point by programmed number of ssi_clk cycles + 0.5 * (ssi_clk period). Thus, the sampling is done on negative edge of ssi_clk signal as described in the figure Figure 12-3-11.
-![unname images](./pictures/chapter/2/2-46.png)
+![](./pictures/chapter/2/2-46.png)
 Figure 12-3-11 Effects of Round-Trip Routing Delays on the sclk_out Signal
 The slave uses the sclk_out signal from the master as a strobe in order to drive rxd signal data onto the serial bus. Routing and sampling delays on the sclk_out signal by the slave device can mean that the rxd bit has not stabilized to the correct value before the master samples the rxd signal. Figure 12-11 shows an example of how a routing delay on the rxd signal can result in an incorrect rxd value at the default time when the master samples the port.
 Note:
@@ -22281,7 +22281,7 @@ Note:
 Fsclk_out = Fssi_clk/SCKDV
 Where, SCKDV is a programmable register holding any even value in the range 0 – 65,534. If SCKDV = 0, sclk_out is disabled.
 The sclk_out line only toggles when an active transfer is in progress. At all other time, it is held in inactive state, as define by the serial protocol under which it operates.Figure 12-3-12 illustrates the maximum ratio between sclk_out signal and ssi_clk signal.
-![unname images](./pictures/chapter/2/2-35.png)
+![](./pictures/chapter/2/2-35.png)
 Figure 12-3-12 Maximum sclk_out/ssi_clk Ratio
 
 #### 12.3.3.4 Internal DMA Feature
@@ -23014,7 +23014,7 @@ Controller supports the following:
 - Supports 4-bit data bus width and the UHS-I interface towards the physical layer in the legacy SD modes, in addition to supporting the UHS-II interface with SD-TRAN.
 - Supports 4-bit and 8-bit data bus widths for the eMMC interface.
 The controller supports non-DMA mode and also various DMA options, such as SDMA, ADMA2, and ADMA3, as specified in the SD standards.
-![unname images](./pictures/others/controller.jpeg)
+![](./pictures/others/controller.jpeg)
 
 #### 12.4.2.2 Programming Steps
 
@@ -23035,7 +23035,7 @@ card.
 #### 12.4.2.3 Card Detection Sequence
 
 &#8195; &#8195;Figure 12-4-2 shows the sequence for detecting a card. The procedure outlined in Figure 12-4-2 applies to both SD, SDIO, and UHS-II cards. This programming sequence is not required for an eMMC device as it is non-removable.
-![unname images](./pictures/others/card-detection.jpg)
+![](./pictures/others/card-detection.jpg)
 
 #### 12.4.2.4 Host Controller Setup Sequence
 
@@ -23047,13 +23047,13 @@ card.
 ##### 12.4.2.4.1 SD/UHS-II Interface
 
 &#8195; &#8195;Figure 12-4-3 shows the host controller setup sequence. The register parameters set in this sequence retain their values irrespective of bus speed mode changes.
-![unname images](./Host-Controller-Setup-Sequence.jpeg)
+<!-- Host-Controller-Setup-Sequence.jpeg 文件缺失 -->
 Figure 12-4-3 Host Controller Setup Sequence for SD and UHS-II
 
 ##### 12.4.2.4.2 eMMC Device
 
 &#8195; &#8195;Figure 12-4-4 shows the host controller setup sequence for an eMMC device. In addition to completing the programming sequence in Figure 12-4-4, you must set the parameter EMMC_CRTL_R.CARD_IS_EMMC = 1.
-![unname images](./pictures/chapter/4/Figure-4-3.jpeg)
+![](./pictures/chapter/4/Figure-4-3.jpeg)
 Figure 4-3 Host Controller Setup Sequence for eMMC Interface
 
 #### 12.4.2.5 Clock Control
@@ -23062,19 +23062,19 @@ Figure 4-3 Host Controller Setup Sequence for eMMC Interface
 
 &#8195; &#8195;Figure 12-4-5 shows the sequence for setting up clocks for the controller. The controller requires number of clock signals from the system. All the input clocks are asynchronous to each other. Based on controls available for enabling clocks required for the controller, they are categorized into two types, namely Internal
 clock and Card clock.
-![unname images](./pictures/chapter/4/Figure-4-4.jpg)
+![](./pictures/chapter/4/Figure-4-4.jpg)
 Figure 12-4-5 Host Controller Clock Setup Sequence
 
 ##### 12.4.2.5.2 Card Clock Supply and Stop Sequence
 
 &#8195; &#8195;Figure 12-4-6 shows the flow chart for stopping the clock to card. The procedure outlined in Figure 4-5 applies to both SD/eMMC and UHS-II cards.
-![unname images](./pictures/chapter/4/Figure-4-5.jpg)
+![](./pictures/chapter/4/Figure-4-5.jpg)
 Figure 12-4-6 Card Clock Supply and Stop Sequence
 
 ##### 12.4.2.5.3 SD Clock Frequency Change Sequence
 
 Figure 12-4-7 shows the sequence for changing SD/UHS-II clock frequency.
-![unname images](./pictures/chapter/4/Figure-4-6.jpg)
+![](./pictures/chapter/4/Figure-4-6.jpg)
 Figure 4-6 SD/UHS-II Clock Frequency Change Sequence
 a:Refer “Card Clock Supply and Stop Sequence”
 
@@ -23082,7 +23082,7 @@ a:Refer “Card Clock Supply and Stop Sequence”
 
 ##### 12.4.2.6.1 SD/UHS-II Card Interface Detection
 
-![unname images](./pictures/chapter/4/Figure-4-7.jpg)
+![](./pictures/chapter/4/Figure-4-7.jpg)
 Figure 12-4-8 SD/UHS-II Card Interface Detection Sequence
 
 a Refer “Host Controller Clock Setup Sequence”.
@@ -23095,13 +23095,13 @@ d Refer “SD Changing Bus Speed Mode”.
 
 Figure 12-4-9 shows timing of latency compensation implemented by the controller for reading UHS-II interface
 detection in the Present State register, after setting the SD Clock Enable in Step 5 in . The latency introduced between setting SD Clock Enable and STB.L on D0 line is compensated by delaying the read operation of the Present State register.
-![unname images](./pictures/chapter/4/Figure-4-8.jpg)
+![](./pictures/chapter/4/Figure-4-8.jpg)
 Figure 12-4-9 Latency Compensation for Reading UHS-II IF Detection
 
 ##### 12.4.2.6.2 eMMC Card Interface Setup
 
 Figure 12-4-10 shows the programming sequence to set up an eMMC device.
-![unname images](./pictures/chapter/4/Figure-4-9.jpg)
+![](./pictures/chapter/4/Figure-4-9.jpg)
 Figure 12-4-10 eMMC Card Setup Sequence
 a Refer SD Changing Bus Speed Mode.
 b Refer Card Clock Supply and Stop Sequence.
@@ -23112,13 +23112,13 @@ c Refer SD Card Initialization and Identification.
 ##### 12.4.2.7.1 Timeout Setting for an SD/eMMC Bus
 
 Figure 12-4-11 shows the timeout setting for an SD/eMMC bus.
-![unname images](./pictures/chapter/4/Figure-4-14.jpg)
+![](./pictures/chapter/4/Figure-4-14.jpg)
 Figure 12-4-11 SD/eMMC Bus Timeout Setting
 
 ##### 12.4.2.7.2 Timeout Setting for a UHS-II Bus
 
 Figure 12-4-12 shows the timeout setting on the UHS-II bus.
-![unname images](./pictures/chapter/4/Figure-4-15.jpg)
+![](./pictures/chapter/4/Figure-4-15.jpg)
 Figure 12-4-12 UHS-II Bus Timeout Setting
 
 #### 12.4.2.8 Abort Transaction
@@ -23136,45 +23136,45 @@ Both methods are explained in “Asynchronous Abort” on page XXX and “Synchr
 ##### 12.4.2.8.1 Abort Command Sequence
 
 Figure 12-4-13 Abort Command Sequence
-![unname images](./pictures/chapter/4/Figure-4-16.jpg)
+![](./pictures/chapter/4/Figure-4-16.jpg)
 
 ##### 12.4.2.8.2 Asynchronous Abort
 
 Figure 12-4-14 Asynchronous Abort Sequence
-![unname images](./pictures/chapter/4/Figure-4-17.jpg)
+![](./pictures/chapter/4/Figure-4-17.jpg)
 a Refer Abort Command Sequence.
 
 ##### 12.4.2.8.3 Synchronous Abort
 
 Figure 12-4-15 Synchronous Abort Sequence
-![unname images](./pictures/chapter/4/Figure-4-18.jpg)
+![](./pictures/chapter/4/Figure-4-18.jpg)
 
 #### 12.4.2.9 SD/SDIO Transaction Mode
 
 ##### 12.4.2.9.1 SD Card Initialization and Identification
 
 Figure 12-4-16 shows the sequence for SD card initialization and identification.
-![unname images](./pictures/chapter/4/Figure-4-19.jpg)
+![](./pictures/chapter/4/Figure-4-19.jpg)
 Figure 12-4-17 SD Card Initialization and Identification
-![unname images](./pictures/chapter/4/Figure-4-20.jpg)
+![](./pictures/chapter/4/Figure-4-20.jpg)
 
 ##### 12.4.2.9.2 SD Changing Bus Width
 
 Figure 12-4-18 shows the sequence for changing bit mode on SD Bus.
-![unname images](./pictures/chapter/4/Figure-4-21.jpg)
+![](./pictures/chapter/4/Figure-4-21.jpg)
 Figure 12-4-18 Change Bus Width Sequence
 
 ##### 12.4.2.9.3 SD Bus Power Control
 
 Figure 12-4-19 shows the sequence for controlling the SD Bus Power.
-![unname images](./pictures/chapter/4/Figure-4-22.jpg)
+![](./pictures/chapter/4/Figure-4-22.jpg)
 Figure 12-4-19 SD Bus Power Control Sequence
 
 ##### 12.4.2.9.4 Issuing CMD without Data Transfer
 
 Figure 12-4-20 shows the sequence on how to issue and complete an SD command. An SD command may or may not use a data line (DAT) (which is used for busy signaling). Figure 4-23 shows the procedure to issue
 commands for both scenarios.
-![unname images](./pictures/chapter/4/Figure-4-23.jpg)
+![](./pictures/chapter/4/Figure-4-23.jpg)
 Figure 12-4-20 SD Command Issue and Complete
 
 ##### 12.4.2.9.5 Issuing CMD with Data Transfer
@@ -23193,15 +23193,15 @@ Table 4-3 Host Memory Location
 ###### 12.4.2.9.5.1 Issuing CMD with Data Transfer (Not Using DMA/PIO)
 
 Figure 12-4-21 shows the transaction that does not use DMA for data transfer using the DAT line.
-![unname images](./pictures/chapter/4/Figure-4-24.jpg)
+![](./pictures/chapter/4/Figure-4-24.jpg)
 Figure 12-4-21 Transaction Control with Data Transfer Using DAT Line (Not Using DMA)
-![unname images](./pictures/chapter/4/Figure-4-25.jpeg)
+![](./pictures/chapter/4/Figure-4-25.jpeg)
 Figure 12-4-22 Transaction Control with Data Transfer Using DAT Line (Not Using DMA)
 
 ###### 12.4.2.9.5.2 Issuing CMD with Data Transfer (Using SDMA)
 
 Figure 12-4-23 shows the transaction that uses SDMA for data transfer using the DAT line.
-![unname images](./pictures/chapter/4/Figure-4-26.jpg)
+![](./pictures/chapter/4/Figure-4-26.jpg)
 Figure 12-4-23 Transaction Control with Data Transfer using SDMA
 Note:ERROR_INT_STAT_R .ADMA_ERR bit is set for all DMA (SDMA, ADMA2 and ADMA3 ) transfers for AXI error response.
 (In case of 64-bit addressing, program the ADMA_SA_HIGH_R register tool.)
@@ -23209,9 +23209,9 @@ Note:ERROR_INT_STAT_R .ADMA_ERR bit is set for all DMA (SDMA, ADMA2 and ADMA3 ) 
 ###### 12.4.2.9.5.3 Issuing CMD with Data Transfer (Using ADMA2)
 
 Figure 12-4-24 and Figure 4-28 show the transaction that uses ADMA2 for data transfer using the DAT line.
-![unname images](./pictures/chapter/4/Figure-4-27.jpg)
+![](./pictures/chapter/4/Figure-4-27.jpg)
 Figure 12-4-24 Transaction Control with Data Transfer Using DAT Line (Using ADMA2)
-![unname images](./pictures/chapter/4/Figure-4-28.jpg)
+![](./pictures/chapter/4/Figure-4-28.jpg)
 Figure 12-4-25 Transaction Control with Data Transfer Using DAT Line (Using ADMA) (Contd)
 During Card Read/Write DMA operations, it is recommended that the very last transfer descriptor also has the 'End' bit set for marginal performance improvement. End bit should always be set on a descriptor of type 'TRAN'.
 Possible descriptor types are provided in Table 4-4 for quick reference.
@@ -23227,7 +23227,7 @@ Table 4-4 Descriptor Types
 ###### 12.4.2.9.5.4 Issuing CMD with Data Transfer (Using ADMA3)
 
 Figure 12-4-26 shows the transaction that uses ADMA3 for data transfer using the DAT line.
-![unname images](./pictures/chapter/4/Figure-4-29.jpg)
+![](./pictures/chapter/4/Figure-4-29.jpg)
 Figure 12-4-26 Transaction Control with Data Transfer Using DAT Line (Using ADMA3)
 Following are the descriptor requirements for an ADMA3 CMD:
 
@@ -23257,13 +23257,13 @@ Table 4-5 Descriptor Types
 
 ##### 12.4.2.9.6 SD Changing Bus Speed Mode
 
-![unname images](./pictures/chapter/4/Figure-4-31.jpg)
+![](./pictures/chapter/4/Figure-4-31.jpg)
 Figure 12-4-27 SD Changing Bus Speed Mode
 
 ##### 12.4.2.9.7 SDIO Card Interrupt
 
 This section discusses the sequence for including an SDIO card interrupt.
-![unname images](./pictures/chapter/4/Figure-4-32.jpg)
+![](./pictures/chapter/4/Figure-4-32.jpg)
 Figure 12-4-28 SDIO Card Interrupt Sequence
 
 #### 12.4.2.10 UHS-II Transaction Mode
@@ -23273,43 +23273,43 @@ Figure 12-4-28 SDIO Card Interrupt Sequence
 ##### 12.4.2.10.1 UHS-II Card Initialization
 
 Figure 12-4-29 shows the programming sequence for initializing an UHS-II card.
-![unname images](./pictures/chapter/4/Figure-4-33.jpg)
+![](./pictures/chapter/4/Figure-4-33.jpg)
 Figure 12-4-29 UHS-II Card Initialization
 
 ##### 12.4.2.10.2 UHS-II Settings Registers’ Setup
 
 Figure 12-4-30 shows the sequence for setting up the UHS-II register.
-![unname images](./pictures/chapter/4/Figure-4-34.jpg)
+![](./pictures/chapter/4/Figure-4-34.jpg)
 Figure 12-4-30 UHS-II Settings Register Setup
 
 ##### 12.4.2.10.3 UHS-II CCMD Packet Issuing
 
 Figure 12-4-31 shows the sequence for issuing a UHS-II CCMD packet.
-![unname images](./pictures/chapter/4/Figure-4-35.jpg)
+![](./pictures/chapter/4/Figure-4-35.jpg)
 Figure 12-4-31 UHS-II CCMD Packet Issuing
 
 ##### 12.4.2.10.4 UHS-II DCMD Packet Issuing
 
 Figure 12-4-32 shows the sequence for issuing a UHS-II DCMD packet.
-![unname images](./pictures/chapter/4/Figure-4-36.jpg)
+![](./pictures/chapter/4/Figure-4-36.jpg)
 Figure 12-4-32 UHS-II DCMD Packet Issuing
 
 ##### 12.4.2.10.5 Entering Dormant or Hibernate Mode
 
 Figure 12-4-33 shows the sequence for entering a dormant or hibernate mode.
-![unname images](./pictures/chapter/4/Figure-4-37.jpg)
+![](./pictures/chapter/4/Figure-4-37.jpg)
 Figure 12-4-33 Entering Dormant or Hibernate Mode
 
 ##### 12.4.2.10.6 SD-TRAN Reset Issuing
 
 Figure 12-4-34 shows the sequence for issuing an SD-TRAN reset.
-![unname images](./pictures/chapter/4/Figure-4-38.jpg)
+![](./pictures/chapter/4/Figure-4-38.jpg)
 Figure 12-4-34 SD-TRAN Reset Issuing
 
 ##### 12.4.2.10.7 Host Full Reset Issuing
 
 Figure 12-4-34 shows the sequence for issuing a host full reset.
-![unname images](./pictures/chapter/4/Figure-4-39.jpg)
+![](./pictures/chapter/4/Figure-4-39.jpg)
 Figure 12-4-34 Host Full Reset Issuing
 Note:UHS_II_CMD_R.UHS_II_CMD_TYPE should be set to 0x3 while issuing UHS-II FULL_RESET CCMD.
 
@@ -23320,7 +23320,7 @@ This section discusses the programming sequence for setting the host controller 
 ##### 12.4.2.11.1 Initializing and Identifying an eMMC Device
 
 Figure 12-4-35 shows the programming sequence to initialize and identify an eMMC device.
-![unname images](./pictures/chapter/4/Figure-4-40.jpg)
+![](./pictures/chapter/4/Figure-4-40.jpg)
 Figure 12-4-35 Card Initialization and Identification Programming Sequence
 
 ##### 12.4.2.11.2 Issue CMD without Data Transfer for an eMMC Device
@@ -23335,13 +23335,13 @@ Note:An application must ensure that the BOOT_ACK_ENABLE bit in BOOT_CTRL_R regi
 ##### 12.4.2.11.4 Switch to Various Speed Modes in an eMMC Device
 
 Figure 12-4-36 shows the programming sequence to switch to various speed modes in an eMMC device. In Figure 4-41, note that CMD6 is effective only during the transfer state.
-![unname images](./pictures/chapter/4/Figure-4-41.jpg)
+![](./pictures/chapter/4/Figure-4-41.jpg)
 Figure 12-4-36 Programming Sequence to Switch to Various Speed Modes in an eMMC Device
 
 ##### 12.4.2.11.5 Changing the Data Bus Width for an eMMC Device
 
 Figure 12-4-37 shows the programming sequence to change the data bus width for an eMMC device. In Figure 4-42, note that CMD6 is effective only during transfer state.
-![unname images](./pictures/chapter/4/Figure-4-42.jpg)
+![](./pictures/chapter/4/Figure-4-42.jpg)
 Figure 12-4-37 Programming Sequence to Change Data Bus Width for an eMMC Device
 
 ##### 12.4.2.11.6 Tuning Sequence for an eMMC Device
@@ -23354,13 +23354,13 @@ For eMMC, CMD21 shall be sent for tuning instead of CMD19 as defined in flow dia
 ###### 12.4.2.11.7.1 Command Queuing Engine Initialization
 
 Figure 12-4-38 shows the programming sequence to initialize the command queuing engine.
-![unname images](./pictures/chapter/4/Figure-4-43.jpg)
+![](./pictures/chapter/4/Figure-4-43.jpg)
 Figure 12-4-38 Initializing the Command Queuing Engine
 
 ###### 12.4.2.11.7.2 Task Submission and Completion in a Command Queuing Engine
 
 Figure 12-4-39 shows the sequence to submit and complete a task in a command queuing engine.
-![unname images](./pictures/chapter/4/Figure-4-44.jpg)
+![](./pictures/chapter/4/Figure-4-44.jpg)
 Figure 12-4-39 Submitting and Completing a Task
 
 ### 12.4.3 Register Descriptions
@@ -25469,7 +25469,7 @@ Figure 12-5-1 shows the following functional groupings of the main interfaces to
 [Figure 12-5-1](#Figure_12-5-1) GPIO Block Diagram
 <a id=Figure_12-5-1></a>
 
-![图片描述](./pictures/chapter/12/12-6-1.png)<br>
+![](./pictures/chapter/12/12-6-1.png)<br>
 
 ### 12.5.4 Function Description
 
@@ -25481,7 +25481,7 @@ The data and control flow for a signal are shown in Figure 12-5-2.<br>
 [Figure 12-5-2](#Figure_12-5-2) Control RTL Block Diagram
 <a id=Figure_12-5-2></a>
 
-![图片描述](./pictures/chapter/12/12-6-2.png)<br>
+![](./pictures/chapter/12/12-6-2.png)<br>
 
 ##### 12.5.4.1.1 Software Control Mode
 
@@ -25508,7 +25508,7 @@ The gpio_swporta_ctl signal masks the value on the gpio_ext_porta external signa
 Figure 12-6-2 shows how the hardware/software option is multiplexed, where the control lines for the multiplexing come from a memory-mapped register. It also shows the synchronization registers and the individual bit control of each data and data direction bit.<br>
 Figure 12-6-3 shows a timing diagram of a read to the gpio_ext_porta memory map registers when the direction is set to Input and the metastability registers are included.<br>
 
-![图片描述](./pictures/chapter/12/12-6-3.png)<br>
+![](./pictures/chapter/12/12-6-3.png)<br>
 
 Figure 12-5-3 Read Back of External gpio_ext_porta Data Timing<br>
 
@@ -25530,7 +25530,7 @@ The interrupts are also combined into a single interrupt output signal, which ha
 Whenever GPIO is configured for interrupts, the data direction must be set to Input and the mode must be set to Software for interrupts to be latched. If the data direction register is reprogrammed to Output or the mode register is programmed to enable Hardware mode, then any pending interrupts are not lost. However, no new interrupts are generated.<br>
 Figure 12-6-4 illustrates how the interrupts are generated and how the data flows. The signal names in the diagram correspond to either I/O signals or memory-mapped registers.<br>
 
-![图片描述](./pictures/chapter/12/12-6-4.png)<br>
+![](./pictures/chapter/12/12-6-4.png)<br>
 
 Figure 12-5-4 Interrupt RTL Block Diagram<br>
 
@@ -25544,13 +25544,13 @@ If the gpio_intr_flag connection scheme is used and the interrupt service routin
 &#8195; &#8195;The external signal can be debounced to remove any spurious glitches that are less than one period of the external debouncing clock.<br>
 Figure 12-5-5 shows an RTL diagram of the debounce circuitry. The timing diagrams show an active-high input signal on gpio_ext_portaN. The polarity of the input signal detection is controlled by the memory-mapped signal, gpio_int_polarity. For a falling-edge- or active-low-sensitive input, the input is then inverted and the same debounce logic is used as for rising-edge or active-high level-sensitive interrupts.<br>
 
-![图片描述](./pictures/chapter/12/12-6-5.png)<br>
+![](./pictures/chapter/12/12-6-5.png)<br>
 
 Figure 12-5-5 Debounce RTL Diagram<br>
 
 A timing diagram of the single-edge debounce circuitry is shown in Figure 12-5-6.<br>
 
-![图片描述](./pictures/chapter/12/12-6-6.png)<br>
+![](./pictures/chapter/12/12-6-6.png)<br>
 
 Figure 12-5-6 Debounce Timing With Asynchronous Reset Flip-Flops and GPIO_INT_BOTH_EDGE = 0<br>
 
@@ -25560,7 +25560,7 @@ The dbclk_res_n signal is asynchronously asserted and synchronously de-asserted 
 The debounce circuitry works with only asynchronous reset flip-flops.<br>
 Figure 12-5-7 shows the debounce timing with parameter GPIO_INT_BOTH_EDGE = 1 and the gpio_int_bothedge register programmed to detect both edges.<br>
 
-![图片描述](./pictures/chapter/12/12-6-7.png)<br>
+![](./pictures/chapter/12/12-6-7.png)<br>
 
 Figure 12-5-7 Debounce Timing With GPIO_INT_BOTH_EDGE = 1<br>
 
@@ -25574,27 +25574,27 @@ The gpio_intrclk_en output signal is asserted when either edge-sensitive interru
 
 Figure 12-5-8 shows an RTL diagram of the synchronization and edge detection of interrupt sources on gpio_ext_porta signals, when GPIO_INT_BOTH_EDGE = 0.<br>
 
-![图片描述](./pictures/chapter/12/12-6-8.png)<br>
+![](./pictures/chapter/12/12-6-8.png)<br>
 
 Figure 12-5-8 Synchronization and Edge Detect Interrupt Generation When GPIO_INT_BOTH_EDGE = 0<br>
 
 The MUX allows inclusion or exclusion of the metastability registers at configuration depending on the value of GPIO_PA_SYNC_INTERRUPTS. If this parameter is a 1, the registers are included.<br>
 Figure 12-5-9 shows a timing diagram in which an interrupt is generated on the rising edge of an input on GPIO; this is where the debounce logic is disabled and Metastability registers are included. It also shows how an interrupt is cleared by a write to the interrupt clear register.<br>
 
-![图片描述](./pictures/chapter/12/12-6-9.png)<br>
+![](./pictures/chapter/12/12-6-9.png)<br>
 
 Figure 12-5-9 Interrupt Edge Detection and Interrupt Clear Timing when GPIO_SYNC_PA_INTERRPUTS = 1 (Metastability Included)<br>
 
 A case may arise where the Interrupt Service Routine (ISR) writes to the interrupt clear register in order to clear an existing interrupt during the same clock cycle in which a new interrupt is detected. In such a case, writing to the interrupt clear register clears only the first interrupt. The second interrupt is not lost, since setting an interrupt has a higher priority than clearing it.<br>
 Figure 12-5-10 shows a timing diagram similar to Figure 12-5-9, except that Metastability registers are removed. It also shows how an interrupt is cleared by a write to the interrupt clear register.<br>
 
-![图片描述](./pictures/chapter/12/12-6-10.png)<br>
+![](./pictures/chapter/12/12-6-10.png)<br>
 
 Figure 12-5-10 Interrupt Edge Detection and Interrupt Clear Timing when GPIO_SYNC_PA_INTERRPUTS = 0 (Metastability Removed)<br>
 
 Figure 12-5-11 shows such a case where the debounce logic is unused. In this timing diagram, meta_out and edge_detect_out are the outputs of the second metastability register and the edge detect logic, respectively. The second edge detection occurs on the same cycle as the write to the interrupt clear register. In this example, the write to the interrupt clear register does not clear the second interrupt, and the gpio_intr{_n} signal is not de-asserted.<br>
 
-![图片描述](./pictures/chapter/12/12-6-11.png)<br>
+![](./pictures/chapter/12/12-6-11.png)<br>
 
 Figure 12-5-11 Write to Interrupt Clear Register, Coincident with Detection of New Interrupt<br>
 
@@ -25603,19 +25603,19 @@ Figure 12-5-11 Write to Interrupt Clear Register, Coincident with Detection of N
 &#8195; &#8195;Interrupt detection logic for both the rising edge and the falling edge is available only when GPIO_INT_BOTH_EDGE = 1 and this logic detects the interrupt on both the rising edge and the falling edge when the gpio_int_bothedge register is programmed to 1.<br>
 Figure 12-5-12 shows the synchronization and edge detect interrupt generation of the interrupt sources on gpio_ext_portaN signals when GPIO_INT_BOTH_EDGE = 1.<br>
 
-![图片描述](./pictures/chapter/12/12-6-12.png)<br>
+![](./pictures/chapter/12/12-6-12.png)<br>
 
 Figure 12-5-12 Synchronization and Edge Detect Interrupt Generation When GPIO_INT_BOTH_EDGE = 1<br>
 
 Figure 12-5-13 shows a timing diagram where an interrupt is generated on both the rising edge and the falling edge of an input on Port A, that is, with GPIO_INT_BOTH_EDGE = 1 and gpio_int_bothedge programmed to detect both edges. In this scenario, debounce logic is disabled and metastability registers are included. This figure also shows how an interrupt is cleared by a write to the interrupt clear register.<br>
 
-![图片描述](./pictures/chapter/12/12-6-13.png)<br>
+![](./pictures/chapter/12/12-6-13.png)<br>
 
 Figure 12-5-13 Interrupt Edge Detection and Interrupt Clear Timing When GPIO_SYNC_PA_INTERRUPTS = 1 and GPIO_INT_BOTH_EDGE = 1 (Metastability Included)<br>
 
 Figure 12-5-14 shows a timing diagram similar to Figure 3-12, except that in this scenario, metastability registers are removed.<br>
 
-![图片描述](./pictures/chapter/12/12-6-14.png)<br>
+![](./pictures/chapter/12/12-6-14.png)<br>
 
 Figure 12-5-14 Interrupt Edge Detection and Interrupt Clear Timing When GPIO_SYNC_PA_INTERRPUTS = 0 and GPIO_INT_BOTH_EDGE = 1 (Metastability Removed)<br>
 
@@ -25623,7 +25623,7 @@ Figure 12-5-14 Interrupt Edge Detection and Interrupt Clear Timing When GPIO_SYN
 
 Figure 12-5-15 shows the generation of level-sensitive interrupts. As for edge-detect interrupts, the user can configure GPIO with or without debounce logic.<br>
 
-![图片描述](./pictures/chapter/12/12-6-15.png)<br>
+![](./pictures/chapter/12/12-6-15.png)<br>
 
 Figure 12-5-15 Level-Sensitive Interrupt RTL Diagram<br>
 
@@ -25632,7 +25632,7 @@ This is a memory-mapped bit that inserts two metastability registers clocked off
 The input signal is inverted for active-low level-sensitive interrupts. The same detection logic is used here as is used for active-high level-sensitive interrupts.<br>
 Figure 12-5-16 shows the generation of an active-low level-sensitive interrupt where the debounce circuitry is disabled.<br>
 
-![图片描述](./pictures/chapter/12/12-6-16.png)<br>
+![](./pictures/chapter/12/12-6-16.png)<br>
 
 Figure 12-5-16 Active-Low Level-Sensitive Interrupt Generation Timing<br>
 
@@ -26084,7 +26084,7 @@ The USB 2.0 part supports the transmission rate of 480Mbit/s specified by the US
 
 #### 12.6.2.1 Logical Block Diagram
 
-![unname images](./pictures/images/usb_block.png)
+![](./pictures/images/usb_block.png)
 Figure 12- Logical block diagram of the USB 2.0 module
 
 #### 12.6.2.2 Features
@@ -28033,7 +28033,7 @@ The LSADC has the following features:<br>
 
 Figure [12-7-1](#12.8图1) shows the following functional groupings of the main interfaces to the LSADC block:<br>
 
-![图片描述](./pictures/chapter/12/12-8-1.png)<br>
+![](./pictures/chapter/12/12-8-1.png)<br>
 
 Figure **<a id=12.8图1></a>12-7-1** LSADC Block Diagram<br>
 
@@ -28043,7 +28043,7 @@ The LSADC in the MAIX3 is the CANAAN IP team's 6-channel, 12bit resolution (10bi
 
 The internal structure of LSADC is shown in Figure [12-7-2](#12.8图2):<br>
 
-![图片描述](./pictures/chapter/12/12-8-2.png)<br>
+![](./pictures/chapter/12/12-8-2.png)<br>
 
 Figure **<a id=12.8图2></a>12-7-2** LSADC Architecture Diagram<br>
 
@@ -28059,14 +28059,14 @@ The four output modes of LSADC are as follows: <br>
 In the continuous sampling and continuous output mode, the converted data is temporarily stored in the DATA_MEM module inside adc_wrapper, and 8 data are stored for burst transmission. In order to make LSADC usage as flexible as possible, three 16x12bit FIFOs are built into the DATA_MEM module to realize the temporary storage of the output data of the maximum three-way conversion. At the same time, there are six 12bit data registers to store the data of the single converted digital signal.<br>
 As shown in the Figure [12-8-3](#12.8图3), it is the conversion sequence diagram when LSADC continuously switches the input port:<br>
 
-![图片描述](./pictures/chapter/12/12-8-3.png)<br>
+![](./pictures/chapter/12/12-8-3.png)<br>
 
 Figure **<a id=12.8图3></a>12-7-3** LSADC Continuously Switches Input Conversion Sequence diagram<br>
 
 When the input port is continuously switched (the switch is automatically controlled by the hardware circuit), 21*Tclk+5us=18.9375us (Tclk=1/16MHz) is required for a data conversion. In the slowest case (continuous switching of three inputs), 18.9375us*3 is required for a set of data conversion, that is, the conversion rate is about 50K times per second.<br>
 As shown in the Figure [12-7-4](#12.8图4), it is the conversion sequence diagram of LSADC single-channel input:
 
-![图片描述](./pictures/chapter/12/12-8-4.png)<br>
+![](./pictures/chapter/12/12-8-4.png)<br>
 
 Figure **<a id=12.8图4></a>12-7-4** LSADC Single-channel Input Conversion Sequence Diagram<br>
 
@@ -28242,7 +28242,7 @@ Table **<a id=12.8表9></a>12-7-9** LSADC Interface Description<br>
 
 The following Figure [12-7-5](#12.8图5) shows the timing diagram of LSADC initialization and initial calibration:<br>
 
-![图片描述](./pictures/chapter/12/12-8-5.png)<br>
+![](./pictures/chapter/12/12-8-5.png)<br>
 
 Figure **<a id=12.8图5></a>12-7-5** LSADC Initializes The Sequence Diagram<br>
 
@@ -28277,7 +28277,7 @@ The PWM has the following features:<br>
 
 Figure [12-8-1](#12.9图1) shows the following functional groupings of the main interfaces to the PWM block:<br>
 
-![图片描述](./pictures/chapter/12/12-9-1.png)<br>
+![](./pictures/chapter/12/12-9-1.png)<br>
 
 Figure **<a id=12.9图1></a>12-8-1** PWM Block Diagram<br>
 
@@ -28294,7 +28294,7 @@ The internal structure of PWM is shown in Figure [12-8-2](#12.9图2), and its ch
 5. Each PWM output can generate periodic pulse signal or one-time pulse signal.<br>
 6. Each PWM output can be used as a period accurate interrupt generator.<br>
 
-![图片描述](./pictures/chapter/12/12-9-2.png)<br>
+![](./pictures/chapter/12/12-9-2.png)<br>
 
 Figure **<a id=12.9图2></a>12-8-2** PWM Architecture Diagram<br>
 
@@ -28414,10 +28414,10 @@ Table **<a id=12.9表6></a>12-8-6** PWM Interface Description<br>
 
 For detailed description on each Pin, please refer to the [K230 Pinout Spreadsheets](https://kendryte-download.canaan-creative.com/developer/k230/HDK/K230%E7%A1%AC%E4%BB%B6%E6%96%87%E6%A1%A3/K230_PINOUT_V1.2_20240822.xlsx). If above link is unavailable, please visit the [Canaan Developer Community](https://developer.canaan-creative.com/resource/) to search for the latest version.
 
-![K230 Pin Map](./pictures/images/K230_Pin_Map.png)
+![](./pictures/images/K230_Pin_Map.png)
 Figure 12-9-1 K230 Pin Map
 
-![K230D Pin Map](./pictures/images/K230D_Pin_Map.png)
+![](./pictures/images/K230D_Pin_Map.png)
 Figure 12-9-2 K230D Pin Map
 
 ### 12.9.2 IO MUX and PAD control register
@@ -28592,7 +28592,7 @@ Base Address : 0x9100_0000
 PMU (power management unit) is used to control the core power on and off.The power management unit (PMU) controls output IOs to enable or disable the PMIC power supply to CORE domain to achieve low power consumption control in the CORE domain. The PADs inputs, RTC timer interrupts, or configurable register values can be programed to control the outputs to control the external PMIC.
 <a id=Figure_14-1-1></a>
 
-![PMU architecture](./pictures/pmu/pmu_architecture.png)
+![](./pictures/pmu/pmu_architecture.png)
 [Figure 14-1-1](#Figure_14-1-1) PMU block diagram
 
 ## 14.2 features
@@ -28634,7 +28634,7 @@ The following is the detail description of PMU.
 <p align=left>There are iso isolated signals on both sides of the Normal domain and the pmu domain. The signals from the normal domain to the pmu domain are in the pmu domain and are automatically removed after the PAD70 is enabled for about 60ms. Signals from the pmu to the normal domain are enabled by iso by default in the normal domain. If you want to access the pmu, you need to enable ISO control registers in sysctl.
 <p align=left>When the core domain needs to be powered off, the software needs to ensure that the effective data in the core domain has been stored and the last request is sent after there is no effective operation command.
 
-![PMU interrupt control](./pictures/pmu/pmu_interrupt_control.png)
+![](./pictures/pmu/pmu_interrupt_control.png)
 
 The PMU supports different combinations logic control of six groups of input PAD signals and interrupt signals of the digital RTC module to generate the required output signals and interrupt to cpu. Six groups of input pads support the following interrupt detection functions:
 
@@ -29039,12 +29039,12 @@ offset Address: 0x00ac Total reset value: 0x0
 
 <p align=center>
 
-![pmu code reset](./pictures/pmu/pmu_cold_start_flow.png)
+![](./pictures/pmu/pmu_cold_start_flow.png)
  <p align=left>
 
 ### 14.6.2 Working to low power and wake up flow
 
-![pmu woking to low power and wake up flow](./pictures/pmu/pmu_restart.png)
+![](./pictures/pmu/pmu_restart.png)
 
 # 15 Decompress Engine
 
@@ -29069,7 +29069,7 @@ offset Address: 0x00ac Total reset value: 0x0
 [Figure 15-2-1](#Figure_15-2-1)  block diagram
 <a id=Figure_15-2-1></a>
 
-![unname images](./pictures/others/decomp.png)
+![](./pictures/others/decomp.png)
 
 ## 15.3 Programming Guideline
 
@@ -29134,7 +29134,7 @@ Offset Address : 0xc Total Reset Value: 0x0<br>
 [Figure 16-1-1](#Figure_16-1-1) FFT block diagram
 <a id=Figure_16-1-1></a>
 
-![FFT block diagram](./pictures/others/FFT.png)
+![](./pictures/others/FFT.png)
 
 ## 16.2 Features
 
@@ -29328,7 +29328,7 @@ The block diagram of HDI is shown in Figure 17-2-1.
 <div align=center>
 <a id=Figure_17-2-1></a>
 
-![unname images](./pictures/images/hdi_block_diagram.jpg)
+![](./pictures/images/hdi_block_diagram.jpg)
 
 </div>
 
