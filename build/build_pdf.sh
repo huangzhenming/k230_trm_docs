@@ -13,7 +13,7 @@ SOURCE_MD="src/K230_TRM.md"
 BUILD_DIR="build"
 
 echo "=== Step 0: Ensure Docker images exist ==="
-docker image inspect k230-pandoc >/dev/null 2>&1 || docker build -t k230-pandoc "$BUILD_DIR/Dockerfile"
+docker image inspect k230-pandoc >/dev/null 2>&1 || docker build -t k230-pandoc -f "$BUILD_DIR/Dockerfile" "$BUILD_DIR"
 docker image inspect k230-bookmark >/dev/null 2>&1 || docker build -f "$BUILD_DIR/Dockerfile.bookmark" -t k230-bookmark "$BUILD_DIR"
 
 echo "=== Step 1: Split markdown into chapters ==="
