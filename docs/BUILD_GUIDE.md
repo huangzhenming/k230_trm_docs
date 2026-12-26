@@ -59,3 +59,19 @@ docker build -f Dockerfile.bookmark -t k230-bookmark .
 - 书签提取依赖 `src/K230_TRM.md` 中的标题格式（`# 1 Title`、`## 1.1 Subtitle` 等）
 - 如果修改了标题格式，需要同步更新 `build/add_bookmark.py` 中的正则表达式
 - `src/chapters/` 目录是自动生成的，不要手动编辑
+
+## 发布（Release）
+
+版本号只来自 git tag，格式必须为 `vX.X.X`。发布步骤：
+
+1. 更新 `src/K230_TRM.md` 前言中的版本号、发布日期和修订历史
+2. 打标签并推送：
+   ```bash
+   git tag vX.X.X
+   git push origin main --tags
+   ```
+3. GitHub Actions 检测到 `v*.*.*` 标签后自动构建带书签的 PDF 并发布 GitHub
+   Release，附件为 `K230_TRM_vX.X.X.pdf`
+
+日常验证（不发布）：在 Actions 页面手动触发 "Build PDF"（workflow_dispatch），
+只生成 PDF artifact，不发 Release。
