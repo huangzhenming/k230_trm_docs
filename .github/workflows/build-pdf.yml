@@ -1,0 +1,41 @@
+name: Build PDF
+
+# 触发规则：
+#   - 推送 vX.X.X 标签  -> 自动构建并发布 GitHub Release（带书签的 PDF）
+#   - 手动触发 (workflow_dispatch) -> 仅构建并上传 artifact（用于 main 等分支调试）
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build PDF
+        # build_pdf.sh 会自动构建缺失的 Docker 镜像并检测浏览器
+        run: ./build/build_pdf.sh dist/K230_TRM.pdf
+
+      - name: Upload PDF artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: k230-trm-pdf
+          path: dist/K230_TRM_with_bookmarks.pdf
+
+      - name: Publish GitHub Release (tag only)
+        if: startsWith(github.ref, 'refs/tags/')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ASSET="K230_TRM_${GITHUB_REF_NAME}.pdf"
+          cp dist/K230_TRM_with_bookmarks.pdf "$ASSET"
+          gh release create "$GITHUB_REF_NAME" "$ASSET" \
+            --title "K230 TRM ${GITHUB_REF_NAME}" \
+            --generate-notes

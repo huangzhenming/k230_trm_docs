@@ -12,6 +12,10 @@ CHAPTERS_DIR="src/chapters"
 SOURCE_MD="src/K230_TRM.md"
 BUILD_DIR="build"
 
+echo "=== Step 0: Ensure Docker images exist ==="
+docker image inspect k230-pandoc >/dev/null 2>&1 || docker build -t k230-pandoc "$BUILD_DIR/Dockerfile"
+docker image inspect k230-bookmark >/dev/null 2>&1 || docker build -f "$BUILD_DIR/Dockerfile.bookmark" -t k230-bookmark "$BUILD_DIR"
+
 echo "=== Step 1: Split markdown into chapters ==="
 python3 "$BUILD_DIR/split_chapters.py"
 
@@ -27,9 +31,18 @@ docker run --rm \
   --resource-path=/data
 
 echo ""
-echo "=== Step 3: Convert HTML to PDF using chromium ==="
+echo "=== Step 3: Convert HTML to PDF ==="
 mkdir -p "$(dirname "$OUTPUT")"
-chromium --headless --disable-gpu --no-sandbox \
+BROWSER=""
+for b in chromium chromium-browser google-chrome google-chrome-stable; do
+  if command -v "$b" >/dev/null 2>&1; then BROWSER="$b"; break; fi
+done
+if [ -z "$BROWSER" ]; then
+  echo "ERROR: no chromium/chrome browser found" >&2
+  exit 1
+fi
+echo "Using browser: $BROWSER"
+"$BROWSER" --headless --disable-gpu --no-sandbox \
   --print-to-pdf="$OUTPUT" \
   --no-pdf-header-footer \
   K230_TRM_temp.html 2>&1 | grep -v "ERROR:google_apis\|ERROR:net" || true
