@@ -1,33 +1,42 @@
 # k230_trm_docs
 
-## Getting started
+K230 Technical Reference Manual, written in markdown and built to PDF.
 
-This repository contains the technical reference manual for the K230 product. The technical reference manual is written in markdown and is converted to a PDF file using the markdown preview enhanced plugin in VS Code.
+## Repository layout
 
-## VS Code plugin dependencies
+```
+src/      source markdown (K230_TRM.md; chapters/ is generated, do not edit)
+build/    build tooling (Dockerfiles, build_pdf.sh, split_chapters.py,
+          add_bookmark.py, font-style.html)
+docs/     this documentation + the original reference PDF (comparison baseline)
+dist/     build output (gitignored)
+pictures/ image assets
+```
 
-- markdownlint
-- markdown preview enhanced
-- markdown all in one
-- markdown preview github styling
-- markdown priview mermaid support
-  
-## Development
+## Build the PDF
 
-1. Clone the repository
-1. Open the repository in VS Code
-1. Modify the k230_trm.md file
-1. Fix all makrdownlint errors before your commit
+Requires Docker and Chromium. See [BUILD_GUIDE.md](BUILD_GUIDE.md) for details.
 
-## How to release as PDF format
+```bash
+# one-time: build the Docker images
+cd build
+docker build -t k230-pandoc .
+docker build -f Dockerfile.bookmark -t k230-bookmark .
 
-1. Correct the version number and release date in the preface section of the k230_trm.md file
-1. Update the change log in the k230_trm.md file
-1. Right click on the k230_trm.md file and select "Markdown PDF: Export(pdf)", then new pdf file will be created in the same directory with the name "k230_trm.pdf"
-1. execute the following command to add bookmarks to the PDF file
+# from the repo root: generate dist/K230_TRM.pdf + dist/K230_TRM_with_bookmarks.pdf
+./build/build_pdf.sh
+```
 
-   ```bash
-   python add_bookmarks.py -imd K230_TRM.md  -ipdf K230_TRM.pdf -o k230_trm_vx.x.x_datecode.pdf
-   ```
+## Editing the manual
 
-   where x.x.x is the version number and datecode is the release date
+1. Edit `src/K230_TRM.md`.
+2. Update the version number, release date, and revision history in the preface.
+3. Run `./build/build_pdf.sh` to rebuild the PDF.
+
+The build splits `src/K230_TRM.md` into chapters, renders it to PDF with
+pandoc + Chromium (using the Liberation Sans / Arial-compatible font), then
+adds sidebar bookmarks with PyMuPDF.
+
+> Note: the historical VS Code "Markdown PDF" workflow is superseded by the
+> Docker-based build above, which supports the multi-chapter layout and
+> reproducible fonts.
