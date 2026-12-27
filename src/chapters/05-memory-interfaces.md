@@ -791,7 +791,7 @@ Table 4-1 describes the registers.
 |0x54|[AXIARLEN](#AXIARLEN)|Source Burst Length|
 |0x58|[IDR](#IDR)|Identification Register|
 |0x5c|[SSIC_VERSION_ID](#SSIC_VERSION_ID)|Component version Register|
-|0x60+i*0x4|[DRx](#DRx(for i = 0; i <= 35))(for i = 0; i <= 35)| Data Register|
+|0x60+i*0x4|[DRx](#DRx%28for%20i%20=%200;%20i%20%3C=%2035%29)| Data Register|
 |0x68|[SSI_CTRL](#SSI_CTRL)|Control Register|
 |0xf0|[RX_SAMPLE_DELAY](#RX_SAMPLE_DELAY)|RX Sample Delay Register|
 |0xf4|[SPI_CTRLR0](#SPI_CTRLR0)|SPI_CTRLR0 - SPI Control Register|

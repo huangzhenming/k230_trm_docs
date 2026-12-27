@@ -3340,7 +3340,7 @@ Wait Cycles can be programmed using SPIC_CTRLR0.WAIT_CYCLES field. The wait cycl
 
 To initiate a dual/quad/octal read operation, CTRLR0.SPI_FRF must be set to 01/10 respectively. This sets the transfer type, now for each read command data is transferred in the format specified in CTLR0.SPI_FRF field.
 
-### 12.3.5 Register Summary
+### 12.3.4 Register Summary
 
 &#8195; &#8195;This chapter details all possible registers in the controller. They are arranged hierarchically into maps and blocks (banks).Table 4-1 describes the registers.
 
@@ -3372,7 +3372,7 @@ To initiate a dual/quad/octal read operation, CTRLR0.SPI_FRF must be set to 01/1
 |0x54|[AXIARLEN](#AXIARLEN)|Source Burst Length|
 |0x58|[IDR](#IDR)|Identification Register|
 |0x5c|[SSIC_VERSION_ID](#SSIC_VERSION_ID)| Component version Register|
-|0x60+i*0x4|[DRx](#DRx(for i = 0; i <= 35))(for i = 0; i <= 35)| Data Register|
+|0x60+i*0x4|[DRx](#DRx%28for%20i%20=%200;%20i%20%3C=%2035%29)| Data Register|
 |0x68|[SSI_CTRL](#SSI_CTRL)|Control Register|
 |0xf0|[RX_SAMPLE_DELAY](#RX_SAMPLE_DELAY)|RX Sample Delay Register|
 |0xf4|[SPI_CTRLR0](#SPI_CTRLR0)|SPI_CTRLR0 - SPI Control Register|
@@ -3386,7 +3386,7 @@ To initiate a dual/quad/octal read operation, CTRLR0.SPI_FRF must be set to 01/1
 |0x130|[AXIECR](#AXIECR)|AXI Master Error Interrupt Clear Register|
 |0x134|[DONECR](#DONECR)|Transfer Done Clear Interrupt Clear Register |
 
-### 12.3.4 Register Descriptions
+### 12.3.5 Register Descriptions
 
 **<a id="CTRLR0"></a>CTRLR0**
 
@@ -3969,6 +3969,8 @@ the type of card is always known. Both the programming sequences provide power a
 card.
 7. After powering up the card, the card is initialized. Appropriate sequence as shown in Table 4-1 must to be executed based on type of the connected card.
 8. As both host controller and card are initialized, the host can start sending commands to the card to perform the data transfer. Control and data commands are two types of commands that can be issued to the card. The control command is used to read or write any register in the card. The data command is used for writing or reading data to or from the card. Table 4-2 lists the control and data command sequences for SD, eMMC, and UHS-II cards.
+
+<a id="Card Detection"></a>
 
 #### 12.4.2.3 Card Detection Sequence
 

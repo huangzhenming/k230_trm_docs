@@ -22402,7 +22402,7 @@ Wait Cycles can be programmed using SPIC_CTRLR0.WAIT_CYCLES field. The wait cycl
 
 To initiate a dual/quad/octal read operation, CTRLR0.SPI_FRF must be set to 01/10 respectively. This sets the transfer type, now for each read command data is transferred in the format specified in CTLR0.SPI_FRF field.
 
-### 12.3.5 Register Summary
+### 12.3.4 Register Summary
 
 &#8195; &#8195;This chapter details all possible registers in the controller. They are arranged hierarchically into maps and blocks (banks).Table 4-1 describes the registers.
 
@@ -22448,7 +22448,7 @@ To initiate a dual/quad/octal read operation, CTRLR0.SPI_FRF must be set to 01/1
 |0x130|[AXIECR](#AXIECR)|AXI Master Error Interrupt Clear Register|
 |0x134|[DONECR](#DONECR)|Transfer Done Clear Interrupt Clear Register |
 
-### 12.3.4 Register Descriptions
+### 12.3.5 Register Descriptions
 
 **<a id="CTRLR0"></a>CTRLR0**
 
